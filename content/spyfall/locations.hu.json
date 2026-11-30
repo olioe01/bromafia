@@ -1,0 +1,928 @@
+{
+  "locations": [
+    {
+      "id": "repuloter",
+      "name": "Repülőtér",
+      "roles": [
+        "Pilóta",
+        "Légiutas-kísérő",
+        "Biztonsági őr",
+        "Késésben lévő utas",
+        "Vámtiszt",
+        "Poggyászkezelő",
+        "Duty free eladó"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "korhaz",
+      "name": "Kórház",
+      "roles": [
+        "Sebész",
+        "Ápoló",
+        "Beteg",
+        "Látogató",
+        "Portás",
+        "Mentős",
+        "Gyakornok orvos"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "kaszino",
+      "name": "Kaszinó",
+      "roles": [
+        "Krupié",
+        "Nagy tét játékos",
+        "Biztonsági őr",
+        "Pultos",
+        "Csaló",
+        "Igazgató",
+        "Szerencsétlen turista"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "borton",
+      "name": "Börtön",
+      "roles": [
+        "Rab",
+        "Börtönőr",
+        "Igazgató",
+        "Ügyvéd",
+        "Látogató",
+        "Szakács",
+        "Szökevény"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tengeralattjaro",
+      "name": "Tengeralattjáró",
+      "roles": [
+        "Kapitány",
+        "Szonáros",
+        "Szakács",
+        "Gépész",
+        "Tengerész",
+        "Navigátor",
+        "Rádiós"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "urallomas",
+      "name": "Űrállomás",
+      "roles": [
+        "Parancsnok",
+        "Mérnök",
+        "Tudós",
+        "Űrturista",
+        "Orvos",
+        "Pilóta",
+        "Kísérleti alany"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "kalozhajo",
+      "name": "Kalózhajó",
+      "roles": [
+        "Kapitány",
+        "Matróz",
+        "Szakács",
+        "Fogoly",
+        "Ágyús",
+        "Papagájgazda",
+        "Kincsvadász"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "iskola",
+      "name": "Iskola",
+      "roles": [
+        "Tanár",
+        "Diák",
+        "Igazgató",
+        "Portás",
+        "Takarító",
+        "Szülő",
+        "Menzás néni"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "rendorkapitanysag",
+      "name": "Rendőrkapitányság",
+      "roles": [
+        "Nyomozó",
+        "Járőr",
+        "Gyanúsított",
+        "Ügyvéd",
+        "Tanú",
+        "Ügyeletes",
+        "Újságíró"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "bank",
+      "name": "Bank",
+      "roles": [
+        "Pénztáros",
+        "Igazgató",
+        "Ügyfél",
+        "Biztonsági őr",
+        "Bankrabló",
+        "Hiteltanácsadó",
+        "Takarító"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "szupermarket",
+      "name": "Szupermarket",
+      "roles": [
+        "Pénztáros",
+        "Árufeltöltő",
+        "Vásárló",
+        "Biztonsági őr",
+        "Hentes",
+        "Pékáru-eladó",
+        "Bolti tolvaj"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "strand",
+      "name": "Strand",
+      "roles": [
+        "Úszómester",
+        "Lángosos",
+        "Napozó",
+        "Gyerek",
+        "Fagylaltárus",
+        "Szörfös",
+        "Elveszett papucs tulaja"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "mozi",
+      "name": "Mozi",
+      "roles": [
+        "Jegyszedő",
+        "Popcornárus",
+        "Néző",
+        "Gépész",
+        "Szerelmespár",
+        "Filmkritikus",
+        "Hangos néző"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "etterem",
+      "name": "Étterem",
+      "roles": [
+        "Séf",
+        "Pincér",
+        "Vendég",
+        "Mosogató",
+        "Sommelier",
+        "Ételkritikus",
+        "Tulajdonos"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "edzoterem",
+      "name": "Edzőterem",
+      "roles": [
+        "Személyi edző",
+        "Testépítő",
+        "Kezdő",
+        "Recepciós",
+        "Jógás",
+        "Takarító",
+        "Szelfiző influenszer"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "szalloda",
+      "name": "Szálloda",
+      "roles": [
+        "Recepciós",
+        "Londiner",
+        "Szobalány",
+        "Vendég",
+        "Igazgató",
+        "Biztonsági őr",
+        "Mixer"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "vonat",
+      "name": "Vonat",
+      "roles": [
+        "Kalauz",
+        "Mozdonyvezető",
+        "Utas",
+        "Büfés",
+        "Bliccelő",
+        "Diák",
+        "Nyugdíjas"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "eskuvo",
+      "name": "Esküvő",
+      "roles": [
+        "Menyasszony",
+        "Vőlegény",
+        "Násznagy",
+        "Fotós",
+        "DJ",
+        "Pap",
+        "Részeg rokon"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "temetes",
+      "name": "Temetés",
+      "roles": [
+        "Pap",
+        "Özvegy",
+        "Temetkezési vállalkozó",
+        "Rokon",
+        "Sírásó",
+        "Örökös",
+        "Régi barát"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "allatkert",
+      "name": "Állatkert",
+      "roles": [
+        "Gondozó",
+        "Állatorvos",
+        "Látogató",
+        "Jegyárus",
+        "Fotós",
+        "Iskolás",
+        "Etető"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "cirkusz",
+      "name": "Cirkusz",
+      "roles": [
+        "Bohóc",
+        "Artista",
+        "Oroszlánszelídítő",
+        "Bűvész",
+        "Kötéltáncos",
+        "Néző",
+        "Igazgató"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "muzeum",
+      "name": "Múzeum",
+      "roles": [
+        "Tárlatvezető",
+        "Teremőr",
+        "Turista",
+        "Restaurátor",
+        "Műkincstolvaj",
+        "Diák",
+        "Kurátor"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "templom",
+      "name": "Templom",
+      "roles": [
+        "Pap",
+        "Ministráns",
+        "Hívő",
+        "Kántor",
+        "Turista",
+        "Gyónó",
+        "Sekrestyés"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "rockkoncert",
+      "name": "Rockkoncert",
+      "roles": [
+        "Énekes",
+        "Dobos",
+        "Rajongó",
+        "Biztonsági őr",
+        "Hangmérnök",
+        "Roadie",
+        "Merch-árus"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "fesztival",
+      "name": "Fesztivál",
+      "roles": [
+        "Fellépő",
+        "Fesztiválozó",
+        "Pultos",
+        "Biztonsági őr",
+        "Sátorozó",
+        "Szervező",
+        "Elveszett barát"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "ejszakai-klub",
+      "name": "Éjszakai klub",
+      "roles": [
+        "DJ",
+        "Kidobó",
+        "Pultos",
+        "Táncos",
+        "VIP vendég",
+        "Ruhatáros",
+        "Részeg vendég"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "rendelo-fogorvos",
+      "name": "Rendelő (fogorvos)",
+      "roles": [
+        "Fogorvos",
+        "Asszisztens",
+        "Páciens",
+        "Recepciós",
+        "Fogtechnikus",
+        "Rettegő gyerek",
+        "Gyógyszerügynök"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "fodraszat",
+      "name": "Fodrászat",
+      "roles": [
+        "Fodrász",
+        "Vendég",
+        "Tanuló",
+        "Manikűrös",
+        "Pletykás törzsvendég",
+        "Tulajdonos",
+        "Kozmetikus"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "egyetem",
+      "name": "Egyetem",
+      "roles": [
+        "Professzor",
+        "Hallgató",
+        "Dékán",
+        "Kutató",
+        "Kollégista",
+        "Tanulmányi előadó",
+        "Bukott diák"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "irodahaz",
+      "name": "Irodaház",
+      "roles": [
+        "Főnök",
+        "Gyakornok",
+        "HR-es",
+        "Titkárnő",
+        "Informatikus",
+        "Könyvelő",
+        "Takarító"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "epitkezes",
+      "name": "Építkezés",
+      "roles": [
+        "Művezető",
+        "Kőműves",
+        "Daruskezelő",
+        "Építész",
+        "Villanyszerelő",
+        "Ellenőr",
+        "Segédmunkás"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "farm",
+      "name": "Farm",
+      "roles": [
+        "Gazda",
+        "Traktoros",
+        "Fejőnő",
+        "Állatorvos",
+        "Juhász",
+        "Turista",
+        "Madárijesztő"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sipalya",
+      "name": "Sípálya",
+      "roles": [
+        "Síoktató",
+        "Kezdő síelő",
+        "Felvonókezelő",
+        "Hegyimentő",
+        "Snowboardos",
+        "Hüttés",
+        "Sérült turista"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "hajout-oceanjaro",
+      "name": "Hajóút (óceánjáró)",
+      "roles": [
+        "Kapitány",
+        "Utas",
+        "Szakács",
+        "Animátor",
+        "Pincér",
+        "Tengerész",
+        "Nászutas"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "benzinkut",
+      "name": "Benzinkút",
+      "roles": [
+        "Kutas",
+        "Kamionos",
+        "Pénztáros",
+        "Motoros",
+        "Rendőr",
+        "Utazó család",
+        "Autómosó"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "konyvtar",
+      "name": "Könyvtár",
+      "roles": [
+        "Könyvtáros",
+        "Diák",
+        "Kutató",
+        "Nyugdíjas",
+        "Író",
+        "Portás",
+        "Hangoskodó olvasó"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "szauna",
+      "name": "Szauna",
+      "roles": [
+        "Szaunamester",
+        "Vendég",
+        "Masszőr",
+        "Úszómester",
+        "Recepciós",
+        "Izzadt üzletember",
+        "Nyugdíjas törzsvendég"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tevestudio",
+      "name": "Tévéstúdió",
+      "roles": [
+        "Műsorvezető",
+        "Operatőr",
+        "Rendező",
+        "Vendég",
+        "Sminkes",
+        "Közönség",
+        "Gyártásvezető"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "katonai-bazis",
+      "name": "Katonai bázis",
+      "roles": [
+        "Tábornok",
+        "Közlegény",
+        "Őrmester",
+        "Szakács",
+        "Pilóta",
+        "Orvos",
+        "Kém"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "rendorsegi-razzia",
+      "name": "Rendőrségi razzia",
+      "roles": [
+        "Kommandós",
+        "Nyomozó",
+        "Gyanúsított",
+        "Tolmács",
+        "Tanú",
+        "Kutya",
+        "Riporter"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "birosag",
+      "name": "Bíróság",
+      "roles": [
+        "Bíró",
+        "Ügyész",
+        "Védőügyvéd",
+        "Vádlott",
+        "Tanú",
+        "Esküdt",
+        "Bírósági írnok"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "parlament",
+      "name": "Parlament",
+      "roles": [
+        "Képviselő",
+        "Házelnök",
+        "Újságíró",
+        "Biztonsági őr",
+        "Tolmács",
+        "Lobbista",
+        "Látogató"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "szepsegszalon",
+      "name": "Szépségszalon",
+      "roles": [
+        "Kozmetikus",
+        "Vendég",
+        "Műkörmös",
+        "Masszőr",
+        "Recepciós",
+        "Influenszer",
+        "Tulajdonos"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tetovalo-szalon",
+      "name": "Tetováló szalon",
+      "roles": [
+        "Tetoválóművész",
+        "Vendég",
+        "Piercer",
+        "Tanuló",
+        "Részeg vendég",
+        "Tulajdonos",
+        "Kísérő barát"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "bowlingterem",
+      "name": "Bowlingterem",
+      "roles": [
+        "Pályagondnok",
+        "Játékos",
+        "Pultos",
+        "Csapatkapitány",
+        "Gyerek születésnapos",
+        "Kezdő",
+        "Profi"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "karaoke-bar",
+      "name": "Karaoke bár",
+      "roles": [
+        "Hamis énekes",
+        "Pultos",
+        "DJ",
+        "Lánybúcsús",
+        "Törzsvendég",
+        "Félénk vendég",
+        "Tulajdonos"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "kemping",
+      "name": "Kemping",
+      "roles": [
+        "Kempingvezető",
+        "Sátorozó",
+        "Lakókocsis",
+        "Cserkész",
+        "Horgász",
+        "Medve",
+        "Hátizsákos"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "vidampark",
+      "name": "Vidámpark",
+      "roles": [
+        "Hullámvasút-kezelő",
+        "Gyerek",
+        "Szülő",
+        "Vattacukor-árus",
+        "Rémkastély-szellem",
+        "Biztonsági őr",
+        "Hányós vendég"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "akvarium",
+      "name": "Akvárium",
+      "roles": [
+        "Búvár",
+        "Gondozó",
+        "Látogató",
+        "Tengerbiológus",
+        "Jegyárus",
+        "Iskolás",
+        "Fotós"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sarki-kutatoallomas",
+      "name": "Sarki kutatóállomás",
+      "roles": [
+        "Kutató",
+        "Meteorológus",
+        "Szakács",
+        "Orvos",
+        "Pilóta",
+        "Geológus",
+        "Pingvinmegfigyelő"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "lakatlan-sziget",
+      "name": "Lakatlan sziget",
+      "roles": [
+        "Hajótörött",
+        "Kapitány",
+        "Szakács",
+        "Bennszülött",
+        "Kincskereső",
+        "Turista",
+        "Riporter"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "rejtekhely-maffia",
+      "name": "Rejtekhely (maffia)",
+      "roles": [
+        "Keresztapa",
+        "Testőr",
+        "Könyvelő",
+        "Beépített rendőr",
+        "Sofőr",
+        "Bérgyilkos",
+        "Új tag"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "szerencsejatek-barlang",
+      "name": "Szerencsejáték-barlang",
+      "roles": [
+        "Bukméker",
+        "Játékos",
+        "Kidobó",
+        "Adós",
+        "Pultos",
+        "Rendőrspicli",
+        "Tulajdonos"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "pizzeria",
+      "name": "Pizzéria",
+      "roles": [
+        "Pizzaszakács",
+        "Futár",
+        "Vendég",
+        "Pincér",
+        "Tulajdonos",
+        "Mosogató",
+        "Éhes diák"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "kocsma",
+      "name": "Kocsma",
+      "roles": [
+        "Csapos",
+        "Törzsvendég",
+        "Kártyás",
+        "Részeg",
+        "Tulajdonos",
+        "Focidrukker",
+        "Turista"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "autoszerviz",
+      "name": "Autószerviz",
+      "roles": [
+        "Szerelő",
+        "Ügyfél",
+        "Főnök",
+        "Tanuló",
+        "Fényező",
+        "Alkatrész-beszerző",
+        "Ideges sofőr"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "hajlektalanszallo",
+      "name": "Hajléktalanszálló",
+      "roles": [
+        "Önkéntes",
+        "Szakács",
+        "Lakó",
+        "Szociális munkás",
+        "Igazgató",
+        "Orvos",
+        "Adományozó"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "ovoda",
+      "name": "Óvoda",
+      "roles": [
+        "Óvónő",
+        "Gyerek",
+        "Dajka",
+        "Szülő",
+        "Igazgató",
+        "Szakács",
+        "Bohóc"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tarsashaz-gyules",
+      "name": "Társasház-gyűlés",
+      "roles": [
+        "Közös képviselő",
+        "Morgós szomszéd",
+        "Új lakó",
+        "Nyugdíjas",
+        "Házmester",
+        "Albérlő",
+        "Ügyvéd"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "lakodalmi-sator",
+      "name": "Lakodalmi sátor",
+      "roles": [
+        "Vőfély",
+        "Zenész",
+        "Szakács",
+        "Menyasszony",
+        "Mulatós vendég",
+        "Pincér",
+        "Násznagy"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "urhajo",
+      "name": "Űrhajó",
+      "roles": [
+        "Kapitány",
+        "Pilóta",
+        "Mérnök",
+        "Tudós",
+        "Idegen lény",
+        "Orvos",
+        "Robot"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "kozepkori-var",
+      "name": "Középkori vár",
+      "roles": [
+        "Király",
+        "Királyné",
+        "Lovag",
+        "Udvari bolond",
+        "Szakács",
+        "Őr",
+        "Boszorkány"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "vadnyugati-szalon",
+      "name": "Vadnyugati szalon",
+      "roles": [
+        "Seriff",
+        "Cowboy",
+        "Pultos",
+        "Pókerjátékos",
+        "Zongorista",
+        "Banditavezér",
+        "Táncosnő"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "titkos-laboratorium",
+      "name": "Titkos laboratórium",
+      "roles": [
+        "Őrült tudós",
+        "Asszisztens",
+        "Kísérleti alany",
+        "Biztonsági őr",
+        "Kém",
+        "Befektető",
+        "Takarító"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "gyogyfurdo",
+      "name": "Gyógyfürdő",
+      "roles": [
+        "Fürdőmester",
+        "Vendég",
+        "Masszőr",
+        "Orvos",
+        "Nyugdíjas",
+        "Sakkozó",
+        "Turista"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "macskamenhely",
+      "name": "Macskamenhely",
+      "roles": [
+        "Önkéntes",
+        "Állatorvos",
+        "Örökbefogadó",
+        "Macskás néni",
+        "Adományozó",
+        "Fotós",
+        "Igazgató"
+      ],
+      "enabled": true
+    }
+  ]
+}

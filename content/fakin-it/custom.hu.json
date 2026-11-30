@@ -1,0 +1,58 @@
+{
+  "id": "custom",
+  "name": "CUSTOM – Saját",
+  "level": "normal",
+  "custom": true,
+  "questions": [
+    {
+      "id": "c-001",
+      "type": "POINT",
+      "prompt": "Ki fog ma este utoljára hazamenni?",
+      "impostorPrompt": "Mutass rá valakire – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "c-002",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha szerinted ez a legjobb társaság, amivel valaha buliztál!",
+      "impostorPrompt": "Kézfeltartás – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "c-003",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire vagy éhes most?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "c-004",
+      "type": "TEXT",
+      "prompt": "Mi lenne a csapatunk mottója?",
+      "impostorPrompt": "Mi lenne a csapatunk kabalaállata?",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "c-005",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Valaki bejelenti, hogy ő hozza a következő buliba a kaját.",
+      "impostorPrompt": "Arckifejezés – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    }
+  ]
+}

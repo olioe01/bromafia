@@ -1,0 +1,1408 @@
+{
+  "words": [
+    {
+      "id": "elefant",
+      "word": "Elefánt",
+      "category": "Állatok",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "zsiraf",
+      "word": "Zsiráf",
+      "category": "Állatok",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "pingvin",
+      "word": "Pingvin",
+      "category": "Állatok",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "kigyo",
+      "word": "Kígyó",
+      "category": "Állatok",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "polip",
+      "word": "Polip",
+      "category": "Állatok",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "teknos",
+      "word": "Teknős",
+      "category": "Állatok",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "nyul",
+      "word": "Nyúl",
+      "category": "Állatok",
+      "aliases": [
+        "Nyuszi"
+      ],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "bagoly",
+      "word": "Bagoly",
+      "category": "Állatok",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "capa",
+      "word": "Cápa",
+      "category": "Állatok",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "kenguru",
+      "word": "Kenguru",
+      "category": "Állatok",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "csiga",
+      "word": "Csiga",
+      "category": "Állatok",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "pok",
+      "word": "Pók",
+      "category": "Állatok",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "flamingo",
+      "word": "Flamingó",
+      "category": "Állatok",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "teve",
+      "word": "Teve",
+      "category": "Állatok",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "krokodil",
+      "word": "Krokodil",
+      "category": "Állatok",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "pillango",
+      "word": "Pillangó",
+      "category": "Állatok",
+      "aliases": [
+        "Lepke"
+      ],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "meduza",
+      "word": "Medúza",
+      "category": "Állatok",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "sun",
+      "word": "Sün",
+      "category": "Állatok",
+      "aliases": [
+        "Sündisznó"
+      ],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "tehen",
+      "word": "Tehén",
+      "category": "Állatok",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "denever",
+      "word": "Denevér",
+      "category": "Állatok",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "pizza",
+      "word": "Pizza",
+      "category": "Étel és ital",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "hamburger",
+      "word": "Hamburger",
+      "category": "Étel és ital",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "banan",
+      "word": "Banán",
+      "category": "Étel és ital",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "fagylalt",
+      "word": "Fagylalt",
+      "category": "Étel és ital",
+      "aliases": [
+        "Fagyi"
+      ],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "langos",
+      "word": "Lángos",
+      "category": "Étel és ital",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "hot-dog",
+      "word": "Hot dog",
+      "category": "Étel és ital",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "torta",
+      "word": "Torta",
+      "category": "Étel és ital",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "sajt",
+      "word": "Sajt",
+      "category": "Étel és ital",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "spagetti",
+      "word": "Spagetti",
+      "category": "Étel és ital",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "gorogdinnye",
+      "word": "Görögdinnye",
+      "category": "Étel és ital",
+      "aliases": [
+        "Dinnye"
+      ],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "kave",
+      "word": "Kávé",
+      "category": "Étel és ital",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "sor",
+      "word": "Sör",
+      "category": "Étel és ital",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "koktel",
+      "word": "Koktél",
+      "category": "Étel és ital",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "pattogatott-kukorica",
+      "word": "Pattogatott kukorica",
+      "category": "Étel és ital",
+      "aliases": [
+        "Popcorn"
+      ],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "croissant",
+      "word": "Croissant",
+      "category": "Étel és ital",
+      "aliases": [
+        "Kifli"
+      ],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "sushi",
+      "word": "Sushi",
+      "category": "Étel és ital",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "tojas",
+      "word": "Tojás",
+      "category": "Étel és ital",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "kolbasz",
+      "word": "Kolbász",
+      "category": "Étel és ital",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "ananasz",
+      "word": "Ananász",
+      "category": "Étel és ital",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "szilvas-gomboc",
+      "word": "Szilvás gombóc",
+      "category": "Étel és ital",
+      "aliases": [
+        "Gombóc"
+      ],
+      "difficulty": 3,
+      "enabled": true
+    },
+    {
+      "id": "auto",
+      "word": "Autó",
+      "category": "Közlekedés",
+      "aliases": [
+        "Kocsi"
+      ],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "bicikli",
+      "word": "Bicikli",
+      "category": "Közlekedés",
+      "aliases": [
+        "Kerékpár"
+      ],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "repulogep",
+      "word": "Repülőgép",
+      "category": "Közlekedés",
+      "aliases": [
+        "Repülő"
+      ],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "hajo",
+      "word": "Hajó",
+      "category": "Közlekedés",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "helikopter",
+      "word": "Helikopter",
+      "category": "Közlekedés",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "villamos",
+      "word": "Villamos",
+      "category": "Közlekedés",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "tank",
+      "word": "Tank",
+      "category": "Közlekedés",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "raketa",
+      "word": "Rakéta",
+      "category": "Közlekedés",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "motor",
+      "word": "Motor",
+      "category": "Közlekedés",
+      "aliases": [
+        "Motorbicikli"
+      ],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "roller",
+      "word": "Roller",
+      "category": "Közlekedés",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "holegballon",
+      "word": "Hőlégballon",
+      "category": "Közlekedés",
+      "aliases": [
+        "Léggömb"
+      ],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "tengeralattjaro",
+      "word": "Tengeralattjáró",
+      "category": "Közlekedés",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "gordeszka",
+      "word": "Gördeszka",
+      "category": "Közlekedés",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "traktor",
+      "word": "Traktor",
+      "category": "Közlekedés",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "mentoauto",
+      "word": "Mentőautó",
+      "category": "Közlekedés",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "csonak",
+      "word": "Csónak",
+      "category": "Közlekedés",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "esernyo",
+      "word": "Esernyő",
+      "category": "Tárgyak",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "szemuveg",
+      "word": "Szemüveg",
+      "category": "Tárgyak",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "ollo",
+      "word": "Olló",
+      "category": "Tárgyak",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "gitar",
+      "word": "Gitár",
+      "category": "Tárgyak",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "telefon",
+      "word": "Telefon",
+      "category": "Tárgyak",
+      "aliases": [
+        "Mobil"
+      ],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "kulcs",
+      "word": "Kulcs",
+      "category": "Tárgyak",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "ora",
+      "word": "Óra",
+      "category": "Tárgyak",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "lampa",
+      "word": "Lámpa",
+      "category": "Tárgyak",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "bogre",
+      "word": "Bögre",
+      "category": "Tárgyak",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "fogkefe",
+      "word": "Fogkefe",
+      "category": "Tárgyak",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "kalapacs",
+      "word": "Kalapács",
+      "category": "Tárgyak",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "gyertya",
+      "word": "Gyertya",
+      "category": "Tárgyak",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "letra",
+      "word": "Létra",
+      "category": "Tárgyak",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "parna",
+      "word": "Párna",
+      "category": "Tárgyak",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "tukor",
+      "word": "Tükör",
+      "category": "Tárgyak",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "hutoszekreny",
+      "word": "Hűtőszekrény",
+      "category": "Tárgyak",
+      "aliases": [
+        "Hűtő"
+      ],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "lakat",
+      "word": "Lakat",
+      "category": "Tárgyak",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "borond",
+      "word": "Bőrönd",
+      "category": "Tárgyak",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "csengo",
+      "word": "Csengő",
+      "category": "Tárgyak",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "taviranyito",
+      "word": "Távirányító",
+      "category": "Tárgyak",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "vilagitotorony",
+      "word": "Világítótorony",
+      "category": "Helyszínek",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "kastely",
+      "word": "Kastély",
+      "category": "Helyszínek",
+      "aliases": [
+        "Vár"
+      ],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "templom",
+      "word": "Templom",
+      "category": "Helyszínek",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "sator",
+      "word": "Sátor",
+      "category": "Helyszínek",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "iglu",
+      "word": "Iglu",
+      "category": "Helyszínek",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "piramis",
+      "word": "Piramis",
+      "category": "Helyszínek",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "hid",
+      "word": "Híd",
+      "category": "Helyszínek",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "eiffel-torony",
+      "word": "Eiffel-torony",
+      "category": "Helyszínek",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "szelmalom",
+      "word": "Szélmalom",
+      "category": "Helyszínek",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "iskola",
+      "word": "Iskola",
+      "category": "Helyszínek",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "korhaz",
+      "word": "Kórház",
+      "category": "Helyszínek",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "borton",
+      "word": "Börtön",
+      "category": "Helyszínek",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "strand",
+      "word": "Strand",
+      "category": "Helyszínek",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "vulkan",
+      "word": "Vulkán",
+      "category": "Helyszínek",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "sziget",
+      "word": "Sziget",
+      "category": "Helyszínek",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "tuzolto",
+      "word": "Tűzoltó",
+      "category": "Foglalkozások",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "szakacs",
+      "word": "Szakács",
+      "category": "Foglalkozások",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "orvos",
+      "word": "Orvos",
+      "category": "Foglalkozások",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "rendor",
+      "word": "Rendőr",
+      "category": "Foglalkozások",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "bohoc",
+      "word": "Bohóc",
+      "category": "Foglalkozások",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "kaloz",
+      "word": "Kalóz",
+      "category": "Foglalkozások",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "urhajos",
+      "word": "Űrhajós",
+      "category": "Foglalkozások",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "buvesz",
+      "word": "Bűvész",
+      "category": "Foglalkozások",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "festo",
+      "word": "Festő",
+      "category": "Foglalkozások",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "fodrasz",
+      "word": "Fodrász",
+      "category": "Foglalkozások",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "pilota",
+      "word": "Pilóta",
+      "category": "Foglalkozások",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "banyasz",
+      "word": "Bányász",
+      "category": "Foglalkozások",
+      "aliases": [],
+      "difficulty": 3,
+      "enabled": true
+    },
+    {
+      "id": "postas",
+      "word": "Postás",
+      "category": "Foglalkozások",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "detektiv",
+      "word": "Detektív",
+      "category": "Foglalkozások",
+      "aliases": [
+        "Nyomozó"
+      ],
+      "difficulty": 3,
+      "enabled": true
+    },
+    {
+      "id": "futball",
+      "word": "Futball",
+      "category": "Sport és játék",
+      "aliases": [
+        "Foci"
+      ],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "kosarlabda",
+      "word": "Kosárlabda",
+      "category": "Sport és játék",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "tenisz",
+      "word": "Tenisz",
+      "category": "Sport és játék",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "bowling",
+      "word": "Bowling",
+      "category": "Sport és játék",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "golf",
+      "word": "Golf",
+      "category": "Sport és játék",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "uszas",
+      "word": "Úszás",
+      "category": "Sport és játék",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "sieles",
+      "word": "Síelés",
+      "category": "Sport és játék",
+      "aliases": [
+        "Sí"
+      ],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "boksz",
+      "word": "Boksz",
+      "category": "Sport és játék",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "darts",
+      "word": "Darts",
+      "category": "Sport és játék",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "sakk",
+      "word": "Sakk",
+      "category": "Sport és játék",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "ijaszat",
+      "word": "Íjászat",
+      "category": "Sport és játék",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "szorf",
+      "word": "Szörf",
+      "category": "Sport és játék",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "biliard",
+      "word": "Biliárd",
+      "category": "Sport és játék",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "horgaszat",
+      "word": "Horgászat",
+      "category": "Sport és játék",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "nap",
+      "word": "Nap",
+      "category": "Természet",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "hold",
+      "word": "Hold",
+      "category": "Természet",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "felho",
+      "word": "Felhő",
+      "category": "Természet",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "szivarvany",
+      "word": "Szivárvány",
+      "category": "Természet",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "villam",
+      "word": "Villám",
+      "category": "Természet",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "fa",
+      "word": "Fa",
+      "category": "Természet",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "virag",
+      "word": "Virág",
+      "category": "Természet",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "kaktusz",
+      "word": "Kaktusz",
+      "category": "Természet",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "hopehely",
+      "word": "Hópehely",
+      "category": "Természet",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "hegy",
+      "word": "Hegy",
+      "category": "Természet",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "vizeses",
+      "word": "Vízesés",
+      "category": "Természet",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "tornado",
+      "word": "Tornádó",
+      "category": "Természet",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "csillag",
+      "word": "Csillag",
+      "category": "Természet",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "gomba",
+      "word": "Gomba",
+      "category": "Természet",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "tuz",
+      "word": "Tűz",
+      "category": "Természet",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "kalap",
+      "word": "Kalap",
+      "category": "Ruházat",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "nyakkendo",
+      "word": "Nyakkendő",
+      "category": "Ruházat",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "csizma",
+      "word": "Csizma",
+      "category": "Ruházat",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "zokni",
+      "word": "Zokni",
+      "category": "Ruházat",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "kesztyu",
+      "word": "Kesztyű",
+      "category": "Ruházat",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "sal",
+      "word": "Sál",
+      "category": "Ruházat",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "napszemuveg",
+      "word": "Napszemüveg",
+      "category": "Ruházat",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "bikini",
+      "word": "Bikini",
+      "category": "Ruházat",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "korona",
+      "word": "Korona",
+      "category": "Ruházat",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "pizsama",
+      "word": "Pizsama",
+      "category": "Ruházat",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "eskuvoi-ruha",
+      "word": "Esküvői ruha",
+      "category": "Ruházat",
+      "aliases": [
+        "Menyasszonyi ruha"
+      ],
+      "difficulty": 3,
+      "enabled": true
+    },
+    {
+      "id": "sapka",
+      "word": "Sapka",
+      "category": "Ruházat",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "diszkogomb",
+      "word": "Diszkógömb",
+      "category": "Buli",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "konfetti",
+      "word": "Konfetti",
+      "category": "Buli",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "lufi",
+      "word": "Lufi",
+      "category": "Buli",
+      "aliases": [
+        "Léggömb"
+      ],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "pezsgo",
+      "word": "Pezsgő",
+      "category": "Buli",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "mikrofon",
+      "word": "Mikrofon",
+      "category": "Buli",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "tancparkett",
+      "word": "Táncparkett",
+      "category": "Buli",
+      "aliases": [],
+      "difficulty": 3,
+      "enabled": true
+    },
+    {
+      "id": "tortagyertya",
+      "word": "Tortagyertya",
+      "category": "Buli",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "fejfajas",
+      "word": "Fejfájás",
+      "category": "Buli",
+      "aliases": [],
+      "difficulty": 3,
+      "enabled": true
+    },
+    {
+      "id": "kidobo",
+      "word": "Kidobó",
+      "category": "Buli",
+      "aliases": [],
+      "difficulty": 3,
+      "enabled": true
+    },
+    {
+      "id": "szelfi",
+      "word": "Szelfi",
+      "category": "Buli",
+      "aliases": [],
+      "difficulty": 3,
+      "enabled": true
+    },
+    {
+      "id": "karaoke",
+      "word": "Karaoke",
+      "category": "Buli",
+      "aliases": [],
+      "difficulty": 3,
+      "enabled": true
+    },
+    {
+      "id": "hangfal",
+      "word": "Hangfal",
+      "category": "Buli",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "sarkany",
+      "word": "Sárkány",
+      "category": "Fantázia",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "szellem",
+      "word": "Szellem",
+      "category": "Fantázia",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "vampir",
+      "word": "Vámpír",
+      "category": "Fantázia",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "robot",
+      "word": "Robot",
+      "category": "Fantázia",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "ufo",
+      "word": "Ufó",
+      "category": "Fantázia",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "unikornis",
+      "word": "Unikornis",
+      "category": "Fantázia",
+      "aliases": [
+        "Egyszarvú"
+      ],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "boszorkany",
+      "word": "Boszorkány",
+      "category": "Fantázia",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "zombi",
+      "word": "Zombi",
+      "category": "Fantázia",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "sello",
+      "word": "Sellő",
+      "category": "Fantázia",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "varazspalca",
+      "word": "Varázspálca",
+      "category": "Fantázia",
+      "aliases": [],
+      "difficulty": 1,
+      "enabled": true
+    },
+    {
+      "id": "kincseslada",
+      "word": "Kincsesláda",
+      "category": "Fantázia",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    },
+    {
+      "id": "tunder",
+      "word": "Tündér",
+      "category": "Fantázia",
+      "aliases": [],
+      "difficulty": 2,
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+coverage/
+.DS_Store
+# Cloudflare credentials – SOHA ne kerüljenek a repóba
+.cloudflared/
+*.pem
+cloudflared-credentials*.json
+content/**/*.tmp

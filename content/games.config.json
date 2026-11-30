@@ -1,0 +1,7 @@
+{
+  "enabled": {
+    "spyfall": true,
+    "fake-artist": true,
+    "fakin-it": true
+  }
+}

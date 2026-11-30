@@ -1,0 +1,608 @@
+{
+  "id": "normal",
+  "name": "NORMAL",
+  "level": "normal",
+  "custom": false,
+  "questions": [
+    {
+      "id": "n-001",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha hazudtál arról, hogy miért nem mentél el egy buliba!",
+      "impostorPrompt": "Kézfeltartás – téma: hétköznapok. Figyeld a többieket, és olvadj be!",
+      "category": "hétköznapok",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-002",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha már aludtál el filmnézés közben moziban!",
+      "impostorPrompt": "Kézfeltartás – téma: hétköznapok. Figyeld a többieket, és olvadj be!",
+      "category": "hétköznapok",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-003",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha úgy tettél, mintha telefonálnál, csak hogy ne kelljen beszélgetned valakivel!",
+      "impostorPrompt": "Kézfeltartás – téma: hétköznapok. Figyeld a többieket, és olvadj be!",
+      "category": "hétköznapok",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-004",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha ettél már a földre esett ételt az ötmásodperces szabály alapján!",
+      "impostorPrompt": "Kézfeltartás – téma: kaja. Figyeld a többieket, és olvadj be!",
+      "category": "kaja",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-005",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha betegszabadságot vettél ki úgy, hogy semmi bajod nem volt!",
+      "impostorPrompt": "Kézfeltartás – téma: munka. Figyeld a többieket, és olvadj be!",
+      "category": "munka",
+      "difficulty": 2,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-006",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha már köszöntél vissza valakinek, aki nem is neked köszönt!",
+      "impostorPrompt": "Kézfeltartás – téma: hétköznapok. Figyeld a többieket, és olvadj be!",
+      "category": "hétköznapok",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-007",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha visszanézted a saját Insta-sztoridat, hogy hányan látták!",
+      "impostorPrompt": "Kézfeltartás – téma: online. Figyeld a többieket, és olvadj be!",
+      "category": "online",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-008",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha elfelejtetted egy közeli barátod születésnapját!",
+      "impostorPrompt": "Kézfeltartás – téma: hétköznapok. Figyeld a többieket, és olvadj be!",
+      "category": "hétköznapok",
+      "difficulty": 2,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-009",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha éjjel kettőkor már rendeltél kaját!",
+      "impostorPrompt": "Kézfeltartás – téma: kaja. Figyeld a többieket, és olvadj be!",
+      "category": "kaja",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-010",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha újracsomagoltál és továbbajándékoztál egy ajándékot!",
+      "impostorPrompt": "Kézfeltartás – téma: hétköznapok. Figyeld a többieket, és olvadj be!",
+      "category": "hétköznapok",
+      "difficulty": 2,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-011",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha szándékosan nem olvastál el egy üzenetet, hogy ne lássák, hogy láttad!",
+      "impostorPrompt": "Kézfeltartás – téma: online. Figyeld a többieket, és olvadj be!",
+      "category": "online",
+      "difficulty": 2,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-012",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha már énekeltél hangosan a zuhany alatt úgy, hogy hallották!",
+      "impostorPrompt": "Kézfeltartás – téma: hétköznapok. Figyeld a többieket, és olvadj be!",
+      "category": "hétköznapok",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-013",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha puskáztál már dolgozatnál!",
+      "impostorPrompt": "Kézfeltartás – téma: suli. Figyeld a többieket, és olvadj be!",
+      "category": "suli",
+      "difficulty": 2,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-014",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha már elaludtál egy fontos esemény előtt, és késtél miatta!",
+      "impostorPrompt": "Kézfeltartás – téma: hétköznapok. Figyeld a többieket, és olvadj be!",
+      "category": "hétköznapok",
+      "difficulty": 2,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-015",
+      "type": "POINT",
+      "prompt": "Ki késik el legnagyobb eséllyel a saját esküvőjéről?",
+      "impostorPrompt": "Mutass rá valakire – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-016",
+      "type": "POINT",
+      "prompt": "Ki a társaság legnagyobb kamugépe?",
+      "impostorPrompt": "Mutass rá valakire – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-017",
+      "type": "POINT",
+      "prompt": "Ki lenne a legrosszabb lakótárs?",
+      "impostorPrompt": "Mutass rá valakire – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-018",
+      "type": "POINT",
+      "prompt": "Ki élné túl legtovább egy zombiapokalipszist?",
+      "impostorPrompt": "Mutass rá valakire – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-019",
+      "type": "POINT",
+      "prompt": "Ki költené el leghamarabb a lottónyereményét?",
+      "impostorPrompt": "Mutass rá valakire – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-020",
+      "type": "POINT",
+      "prompt": "Ki az, aki túl sokat képzel magáról?",
+      "impostorPrompt": "Mutass rá valakire – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 2,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-021",
+      "type": "POINT",
+      "prompt": "Ki lenne a legjobb a valóságshow-ban?",
+      "impostorPrompt": "Mutass rá valakire – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-022",
+      "type": "POINT",
+      "prompt": "Ki tévedne el leghamarabb egy idegen városban térkép nélkül?",
+      "impostorPrompt": "Mutass rá valakire – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-023",
+      "type": "POINT",
+      "prompt": "Ki az, aki a legtöbbet panaszkodik?",
+      "impostorPrompt": "Mutass rá valakire – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-024",
+      "type": "POINT",
+      "prompt": "Ki lenne a legrosszabb főnök?",
+      "impostorPrompt": "Mutass rá valakire – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 2,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-025",
+      "type": "POINT",
+      "prompt": "Ki nevetne fel egy temetésen?",
+      "impostorPrompt": "Mutass rá valakire – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-026",
+      "type": "POINT",
+      "prompt": "Kinek a telefonján van a legtöbb szelfi?",
+      "impostorPrompt": "Mutass rá valakire – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-027",
+      "type": "POINT",
+      "prompt": "Ki válna leghamarabb híres influenszerré?",
+      "impostorPrompt": "Mutass rá valakire – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 2,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-028",
+      "type": "POINT",
+      "prompt": "Ki enné meg a másik kaját a hűtőből szó nélkül?",
+      "impostorPrompt": "Mutass rá valakire – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-029",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire vagy reggeli ember?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: hétköznapok. Figyeld a többieket, és olvadj be!",
+      "category": "hétköznapok",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-030",
+      "type": "NUMBER",
+      "prompt": "Hány órát alszol egy átlagos hétköznap éjszaka?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: hétköznapok. Figyeld a többieket, és olvadj be!",
+      "category": "hétköznapok",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-031",
+      "type": "NUMBER",
+      "prompt": "Hány nyitott fül van most a böngésződben? (10 = tíz vagy több)",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: online. Figyeld a többieket, és olvadj be!",
+      "category": "online",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-032",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire tartod magad jó hazudozónak?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: hétköznapok. Figyeld a többieket, és olvadj be!",
+      "category": "hétköznapok",
+      "difficulty": 2,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-033",
+      "type": "NUMBER",
+      "prompt": "Hány szelet pizzát tudnál megenni egyszerre?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: kaja. Figyeld a többieket, és olvadj be!",
+      "category": "kaja",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-034",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire vagy rendmániás?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: hétköznapok. Figyeld a többieket, és olvadj be!",
+      "category": "hétköznapok",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-035",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire utálod a hétfőt?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: munka. Figyeld a többieket, és olvadj be!",
+      "category": "munka",
+      "difficulty": 2,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-036",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire bírnád ki egy hétig telefon nélkül?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: társaság. Figyeld a többieket, és olvadj be!",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-037",
+      "type": "NUMBER",
+      "prompt": "Hányszor nyomod meg reggel a szundi gombot?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: hétköznapok. Figyeld a többieket, és olvadj be!",
+      "category": "hétköznapok",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-038",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire vagy versenyző típus?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: hétköznapok. Figyeld a többieket, és olvadj be!",
+      "category": "hétköznapok",
+      "difficulty": 2,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-039",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Rájössz, hogy egész nap nyitva volt a sliccelőd.",
+      "impostorPrompt": "Arckifejezés – téma: helyzetek. Figyeld a többieket, és olvadj be!",
+      "category": "helyzetek",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-040",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Megkóstolod a nagymamád legújabb, nagyon rossz receptjét, és ő figyel.",
+      "impostorPrompt": "Arckifejezés – téma: helyzetek. Figyeld a többieket, és olvadj be!",
+      "category": "helyzetek",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-041",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Lekésed a buszt, ami az orrod előtt indul el.",
+      "impostorPrompt": "Arckifejezés – téma: helyzetek. Figyeld a többieket, és olvadj be!",
+      "category": "helyzetek",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-042",
+      "type": "FACE",
+      "prompt": "Arckifejezés: A főnököd felhív vasárnap este.",
+      "impostorPrompt": "Arckifejezés – téma: helyzetek. Figyeld a többieket, és olvadj be!",
+      "category": "helyzetek",
+      "difficulty": 2,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-043",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Valaki elmeséli a film végét, amit még nem láttál.",
+      "impostorPrompt": "Arckifejezés – téma: helyzetek. Figyeld a többieket, és olvadj be!",
+      "category": "helyzetek",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-044",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Nyertél a lottón 2000 forintot.",
+      "impostorPrompt": "Arckifejezés – téma: helyzetek. Figyeld a többieket, és olvadj be!",
+      "category": "helyzetek",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-045",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Kiderül, hogy a WiFi jelszó egész idő alatt az volt, hogy „jelszo”.",
+      "impostorPrompt": "Arckifejezés – téma: helyzetek. Figyeld a többieket, és olvadj be!",
+      "category": "helyzetek",
+      "difficulty": 2,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-046",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Beleharapsz egy citromba.",
+      "impostorPrompt": "Arckifejezés – téma: helyzetek. Figyeld a többieket, és olvadj be!",
+      "category": "helyzetek",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-047",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Valaki az utcán úgy integet, mintha ismerne, de fogalmad sincs, ki az.",
+      "impostorPrompt": "Arckifejezés – téma: helyzetek. Figyeld a többieket, és olvadj be!",
+      "category": "helyzetek",
+      "difficulty": 2,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-048",
+      "type": "FACE",
+      "prompt": "Arckifejezés: A pincér hozza a kaját, de nem a tiéd.",
+      "impostorPrompt": "Arckifejezés – téma: helyzetek. Figyeld a többieket, és olvadj be!",
+      "category": "helyzetek",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-049",
+      "type": "TEXT",
+      "prompt": "Mi a legrosszabb pizzafeltét, amit el tudsz képzelni?",
+      "impostorPrompt": "Mi a legrosszabb fagyiíz, amit el tudsz képzelni?",
+      "category": "kaja",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-050",
+      "type": "TEXT",
+      "prompt": "Mit vinnél magaddal egy lakatlan szigetre?",
+      "impostorPrompt": "Mit vinnél magaddal egy hosszú vonatútra?",
+      "category": "hétköznapok",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-051",
+      "type": "TEXT",
+      "prompt": "Mi lenne a legrosszabb munkahely a világon?",
+      "impostorPrompt": "Mi lenne a legunalmasabb hobbi a világon?",
+      "category": "munka",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-052",
+      "type": "TEXT",
+      "prompt": "Mit kiabálnál, ha egy hullámvasúton ülnél?",
+      "impostorPrompt": "Mit kiabálnál egy focimeccsen?",
+      "category": "hétköznapok",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-053",
+      "type": "TEXT",
+      "prompt": "Mi lenne a legrosszabb WiFi-név a szomszédodnak?",
+      "impostorPrompt": "Mi lenne a legrosszabb név egy háziállatnak?",
+      "category": "online",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-054",
+      "type": "TEXT",
+      "prompt": "Mi a legjobb kifogás, ha késel?",
+      "impostorPrompt": "Mi a legjobb kifogás, ha nem csináltad meg a házit?",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-055",
+      "type": "TEXT",
+      "prompt": "Mit ennél utolsó vacsoraként?",
+      "impostorPrompt": "Mit ennél egy első randin?",
+      "category": "kaja",
+      "difficulty": 2,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-056",
+      "type": "TEXT",
+      "prompt": "Mit csinálnál, ha egy napra láthatatlan lennél?",
+      "impostorPrompt": "Mit csinálnál, ha egy napra repülni tudnál?",
+      "category": "hétköznapok",
+      "difficulty": 2,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-057",
+      "type": "TEXT",
+      "prompt": "Mi lenne a társaság bandájának a neve?",
+      "impostorPrompt": "Mi lenne a társaság focicsapatának a neve?",
+      "category": "társaság",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-058",
+      "type": "TEXT",
+      "prompt": "Mi a legkínosabb dal, amit szeretsz?",
+      "impostorPrompt": "Mi a legjobb dal egy hosszú autóútra?",
+      "category": "hétköznapok",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-059",
+      "type": "TEXT",
+      "prompt": "Mit írnál a saját sírfeliratodra?",
+      "impostorPrompt": "Mit írnál a saját önéletrajzod első sorába?",
+      "category": "munka",
+      "difficulty": 2,
+      "level": "normal",
+      "enabled": true
+    },
+    {
+      "id": "n-060",
+      "type": "TEXT",
+      "prompt": "Mit tennél először, ha milliomos lennél?",
+      "impostorPrompt": "Mit tennél először, ha szabadságra mennél?",
+      "category": "hétköznapok",
+      "difficulty": 1,
+      "level": "normal",
+      "enabled": true
+    }
+  ]
+}

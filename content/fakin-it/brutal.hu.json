@@ -1,0 +1,808 @@
+{
+  "id": "brutal",
+  "name": "BRUTAL 18+",
+  "level": "brutal",
+  "custom": false,
+  "questions": [
+    {
+      "id": "b-001",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha hazudtál a jelenlévők közül valakinek ma este!",
+      "impostorPrompt": "Kézfeltartás – téma: bűnök. Figyeld a többieket, és olvadj be!",
+      "category": "bűnök",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-002",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha arra ébredtél, hogy nem emlékszel a melletted fekvő nevére!",
+      "impostorPrompt": "Kézfeltartás – téma: szex. Figyeld a többieket, és olvadj be!",
+      "category": "szex",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-003",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha loptál egy boltból!",
+      "impostorPrompt": "Kézfeltartás – téma: bűnök. Figyeld a többieket, és olvadj be!",
+      "category": "bűnök",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-004",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha hánytál egy taxiban vagy Uberben!",
+      "impostorPrompt": "Kézfeltartás – téma: buli. Figyeld a többieket, és olvadj be!",
+      "category": "buli",
+      "difficulty": 1,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-005",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha lebuktál a szüleid előtt egy nagyon kínos pillanatban!",
+      "impostorPrompt": "Kézfeltartás – téma: szex. Figyeld a többieket, és olvadj be!",
+      "category": "szex",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-006",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha kibeszélted valakit ebből a szobából a háta mögött!",
+      "impostorPrompt": "Kézfeltartás – téma: barátság. Figyeld a többieket, és olvadj be!",
+      "category": "barátság",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-007",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha olyan helyen ébredtél, amire nem emlékeztél, hogy kerültél oda!",
+      "impostorPrompt": "Kézfeltartás – téma: buli. Figyeld a többieket, és olvadj be!",
+      "category": "buli",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-008",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha nyilvános helyen csináltál olyat, amiért kidobhattak volna!",
+      "impostorPrompt": "Kézfeltartás – téma: szex. Figyeld a többieket, és olvadj be!",
+      "category": "szex",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-009",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha elolvastad a partnered üzeneteit a tudta nélkül!",
+      "impostorPrompt": "Kézfeltartás – téma: bűnök. Figyeld a többieket, és olvadj be!",
+      "category": "bűnök",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-010",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha összepisilted magad felnőttként!",
+      "impostorPrompt": "Kézfeltartás – téma: kínos. Figyeld a többieket, és olvadj be!",
+      "category": "kínos",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-011",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha tetszett valaki ebben a szobában!",
+      "impostorPrompt": "Kézfeltartás – téma: barátság. Figyeld a többieket, és olvadj be!",
+      "category": "barátság",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-012",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha megcsaltál valakit – akár csak egy csókkal!",
+      "impostorPrompt": "Kézfeltartás – téma: bűnök. Figyeld a többieket, és olvadj be!",
+      "category": "bűnök",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-013",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha kidobtak egy szórakozóhelyről!",
+      "impostorPrompt": "Kézfeltartás – téma: buli. Figyeld a többieket, és olvadj be!",
+      "category": "buli",
+      "difficulty": 1,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-014",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha másnaposan mentél dolgozni, és ez látszott is!",
+      "impostorPrompt": "Kézfeltartás – téma: munka. Figyeld a többieket, és olvadj be!",
+      "category": "munka",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-015",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha küldtél olyan képet, amit nagyon nem szeretnél, ha az anyukád látna!",
+      "impostorPrompt": "Kézfeltartás – téma: szex. Figyeld a többieket, és olvadj be!",
+      "category": "szex",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-016",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha úgy tettél, mintha nem ismernéd a saját rokonodat nyilvános helyen!",
+      "impostorPrompt": "Kézfeltartás – téma: kínos. Figyeld a többieket, és olvadj be!",
+      "category": "kínos",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-017",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha hazudtál orvosnak, rendőrnek vagy bírónak!",
+      "impostorPrompt": "Kézfeltartás – téma: bűnök. Figyeld a többieket, és olvadj be!",
+      "category": "bűnök",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-018",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha szándékosan rossz tanácsot adtál egy barátodnak!",
+      "impostorPrompt": "Kézfeltartás – téma: barátság. Figyeld a többieket, és olvadj be!",
+      "category": "barátság",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-019",
+      "type": "POINT",
+      "prompt": "Ki az, aki a legnagyobb eséllyel kerül be a híradóba – de nem jó okból?",
+      "impostorPrompt": "Mutass rá valakire – téma: roast. Figyeld a többieket, és olvadj be!",
+      "category": "roast",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-020",
+      "type": "POINT",
+      "prompt": "Kinek a böngészési előzményei lennének a legijesztőbbek?",
+      "impostorPrompt": "Mutass rá valakire – téma: roast. Figyeld a többieket, és olvadj be!",
+      "category": "roast",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-021",
+      "type": "POINT",
+      "prompt": "Ki az, aki minden buliban elsőként rúgja be magát?",
+      "impostorPrompt": "Mutass rá valakire – téma: buli. Figyeld a többieket, és olvadj be!",
+      "category": "buli",
+      "difficulty": 1,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-022",
+      "type": "POINT",
+      "prompt": "Kinek van a legmocskosabb fantáziája?",
+      "impostorPrompt": "Mutass rá valakire – téma: szex. Figyeld a többieket, és olvadj be!",
+      "category": "szex",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-023",
+      "type": "POINT",
+      "prompt": "Ki az, akit a legkönnyebb lenne lefizetni?",
+      "impostorPrompt": "Mutass rá valakire – téma: roast. Figyeld a többieket, és olvadj be!",
+      "category": "roast",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-024",
+      "type": "POINT",
+      "prompt": "Ki lenne a legügyesebb bűnöző?",
+      "impostorPrompt": "Mutass rá valakire – téma: bűnök. Figyeld a többieket, és olvadj be!",
+      "category": "bűnök",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-025",
+      "type": "POINT",
+      "prompt": "Ki az, aki a legvalószínűbben lesz egyszer valóságshow-szereplő egy kínos epizódban?",
+      "impostorPrompt": "Mutass rá valakire – téma: roast. Figyeld a többieket, és olvadj be!",
+      "category": "roast",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-026",
+      "type": "POINT",
+      "prompt": "Kinek volt a legtöbb egyéjszakás kalandja?",
+      "impostorPrompt": "Mutass rá valakire – téma: szex. Figyeld a többieket, és olvadj be!",
+      "category": "szex",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-027",
+      "type": "POINT",
+      "prompt": "Ki árulná el először a csapatot egy jó összegért?",
+      "impostorPrompt": "Mutass rá valakire – téma: barátság. Figyeld a többieket, és olvadj be!",
+      "category": "barátság",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-028",
+      "type": "POINT",
+      "prompt": "Ki az, aki titokban a legnagyobb szörnyeteg?",
+      "impostorPrompt": "Mutass rá valakire – téma: roast. Figyeld a többieket, és olvadj be!",
+      "category": "roast",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-029",
+      "type": "POINT",
+      "prompt": "Ki az, aki a legtöbbször nem emlékszik az előző estére?",
+      "impostorPrompt": "Mutass rá valakire – téma: buli. Figyeld a többieket, és olvadj be!",
+      "category": "buli",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-030",
+      "type": "POINT",
+      "prompt": "Ki az, aki már biztosan megúszott valami nagyon durvát?",
+      "impostorPrompt": "Mutass rá valakire – téma: bűnök. Figyeld a többieket, és olvadj be!",
+      "category": "bűnök",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-031",
+      "type": "POINT",
+      "prompt": "Ki lenne a legjobb egy felnőttfilmben – kizárólag a színészi játéka alapján?",
+      "impostorPrompt": "Mutass rá valakire – téma: szex. Figyeld a többieket, és olvadj be!",
+      "category": "szex",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-032",
+      "type": "POINT",
+      "prompt": "Ki az, aki tükör előtt gyakorolja a saját beszédeit?",
+      "impostorPrompt": "Mutass rá valakire – téma: roast. Figyeld a többieket, és olvadj be!",
+      "category": "roast",
+      "difficulty": 1,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-033",
+      "type": "POINT",
+      "prompt": "Kinek a párjáról tudsz olyat, amit ő maga sem tud?",
+      "impostorPrompt": "Mutass rá valakire – téma: barátság. Figyeld a többieket, és olvadj be!",
+      "category": "barátság",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-034",
+      "type": "POINT",
+      "prompt": "Ki az, akiről el tudnád képzelni, hogy kettős életet él?",
+      "impostorPrompt": "Mutass rá valakire – téma: bűnök. Figyeld a többieket, és olvadj be!",
+      "category": "bűnök",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-035",
+      "type": "POINT",
+      "prompt": "Kinek a hangja a legidegesítőbb reggel hétkor?",
+      "impostorPrompt": "Mutass rá valakire – téma: roast. Figyeld a többieket, és olvadj be!",
+      "category": "roast",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-036",
+      "type": "POINT",
+      "prompt": "Ki az, aki a legkínosabb dolgot csinálná részegen egy esküvőn?",
+      "impostorPrompt": "Mutass rá valakire – téma: kínos. Figyeld a többieket, és olvadj be!",
+      "category": "kínos",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-037",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire vagy most részeg (vagy józan)?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: buli. Figyeld a többieket, és olvadj be!",
+      "category": "buli",
+      "difficulty": 1,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-038",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire vagy jó az ágyban – szerinted?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: szex. Figyeld a többieket, és olvadj be!",
+      "category": "szex",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-039",
+      "type": "NUMBER",
+      "prompt": "Hányszor hazudtál ma eddig?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: bűnök. Figyeld a többieket, és olvadj be!",
+      "category": "bűnök",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-040",
+      "type": "NUMBER",
+      "prompt": "Hány olyan buli volt az életedben, amire szinte egyáltalán nem emlékszel?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: buli. Figyeld a többieket, és olvadj be!",
+      "category": "buli",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-041",
+      "type": "NUMBER",
+      "prompt": "Hány emberrel csókolóztál már életedben? (10 = tíz vagy több)",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: szex. Figyeld a többieket, és olvadj be!",
+      "category": "szex",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-042",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire bízol meg a tőled jobbra ülőben?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: barátság. Figyeld a többieket, és olvadj be!",
+      "category": "barátság",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-043",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire tartod magad jobbnak a társaság átlagánál?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: roast. Figyeld a többieket, és olvadj be!",
+      "category": "roast",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-044",
+      "type": "NUMBER",
+      "prompt": "Hány olyan kép van rólad a neten, amit törölnél?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: kínos. Figyeld a többieket, és olvadj be!",
+      "category": "kínos",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-045",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire lennél képes eltitkolni egy bűncselekményt?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: bűnök. Figyeld a többieket, és olvadj be!",
+      "category": "bűnök",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-046",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire vagy kalandvágyó a hálószobában?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: szex. Figyeld a többieket, és olvadj be!",
+      "category": "szex",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-047",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire utálod a munkádat vagy az iskoládat?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: munka. Figyeld a többieket, és olvadj be!",
+      "category": "munka",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-048",
+      "type": "NUMBER",
+      "prompt": "Hány shotot bírsz ki, mielőtt rossz döntéseket hozol?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: buli. Figyeld a többieket, és olvadj be!",
+      "category": "buli",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-049",
+      "type": "NUMBER",
+      "prompt": "Hány embert tudnál megnevezni ebben a szobában, akivel összejönnél, ha nem lenne kínos?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: barátság. Figyeld a többieket, és olvadj be!",
+      "category": "barátság",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-050",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire vagy hiú?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: roast. Figyeld a többieket, és olvadj be!",
+      "category": "roast",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-051",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Rájössz, hogy a mikrofon egész végig be volt kapcsolva a céges callon.",
+      "impostorPrompt": "Arckifejezés – téma: kínos. Figyeld a többieket, és olvadj be!",
+      "category": "kínos",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-052",
+      "type": "FACE",
+      "prompt": "Arckifejezés: A szüleid hazaérnek a legrosszabb pillanatban.",
+      "impostorPrompt": "Arckifejezés – téma: szex. Figyeld a többieket, és olvadj be!",
+      "category": "szex",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-053",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Másnap reggel meglátod, mit posztoltál éjjel.",
+      "impostorPrompt": "Arckifejezés – téma: buli. Figyeld a többieket, és olvadj be!",
+      "category": "buli",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-054",
+      "type": "FACE",
+      "prompt": "Arckifejezés: A rendőr megkérdezi, ittál-e ma.",
+      "impostorPrompt": "Arckifejezés – téma: bűnök. Figyeld a többieket, és olvadj be!",
+      "category": "bűnök",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-055",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Megtudod, hogy a legjobb barátod járt az exeddel.",
+      "impostorPrompt": "Arckifejezés – téma: barátság. Figyeld a többieket, és olvadj be!",
+      "category": "barátság",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-056",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Meglátod magad egy közös képen, ahol dupla tokád van.",
+      "impostorPrompt": "Arckifejezés – téma: roast. Figyeld a többieket, és olvadj be!",
+      "category": "roast",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-057",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Az egyéjszakás kalandodról kiderül, hogy ő az új kollégád.",
+      "impostorPrompt": "Arckifejezés – téma: szex. Figyeld a többieket, és olvadj be!",
+      "category": "szex",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-058",
+      "type": "FACE",
+      "prompt": "Arckifejezés: A nagymamád megtalálja a böngészési előzményeidet.",
+      "impostorPrompt": "Arckifejezés – téma: kínos. Figyeld a többieket, és olvadj be!",
+      "category": "kínos",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-059",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Az ingyen pia elfogyott, és még csak tíz óra van.",
+      "impostorPrompt": "Arckifejezés – téma: buli. Figyeld a többieket, és olvadj be!",
+      "category": "buli",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-060",
+      "type": "FACE",
+      "prompt": "Arckifejezés: A vámos megkérdezi, mi van a bőröndödben.",
+      "impostorPrompt": "Arckifejezés – téma: bűnök. Figyeld a többieket, és olvadj be!",
+      "category": "bűnök",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-061",
+      "type": "FACE",
+      "prompt": "Arckifejezés: A főnök a céges bulin elkezd táncolni veled.",
+      "impostorPrompt": "Arckifejezés – téma: munka. Figyeld a többieket, és olvadj be!",
+      "category": "munka",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-062",
+      "type": "FACE",
+      "prompt": "Arckifejezés: A párod anyja véletlenül meglátja az üzeneteidet.",
+      "impostorPrompt": "Arckifejezés – téma: kínos. Figyeld a többieket, és olvadj be!",
+      "category": "kínos",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-063",
+      "type": "TEXT",
+      "prompt": "Mi a legrosszabb dolog, amit részegen csináltál?",
+      "impostorPrompt": "Mi a legrosszabb dolog, amit gyerekként csináltál?",
+      "category": "buli",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-064",
+      "type": "TEXT",
+      "prompt": "Mi lenne a legrosszabb dolog, amit valaki mondhat az ágyban?",
+      "impostorPrompt": "Mi lenne a legrosszabb dolog, amit egy fodrász mondhat munka közben?",
+      "category": "szex",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-065",
+      "type": "TEXT",
+      "prompt": "Mi lenne a társaság legnagyobb szégyenének a neve egy dokumentumfilmben?",
+      "impostorPrompt": "Mi lenne a társaság nyaralásának a címe egy útifilmben?",
+      "category": "roast",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-066",
+      "type": "TEXT",
+      "prompt": "Mi az, amiért biztosan börtönbe kerülnél, ha kiderülne?",
+      "impostorPrompt": "Mi az, amiért biztosan kirúgnának egy edzőteremből?",
+      "category": "bűnök",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-067",
+      "type": "TEXT",
+      "prompt": "Mit nem szeretnél, ha a temetéseden felolvasnának?",
+      "impostorPrompt": "Mit nem szeretnél, ha az esküvődön felolvasnának?",
+      "category": "kínos",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-068",
+      "type": "TEXT",
+      "prompt": "Mi a legkínosabb dolog, amit egy egyéjszakás kaland után mondhatsz?",
+      "impostorPrompt": "Mi a legkínosabb dolog, amit egy állásinterjú végén mondhatsz?",
+      "category": "szex",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-069",
+      "type": "TEXT",
+      "prompt": "Mi az a titok, amit a jelenlévőkről tudsz, de sosem mondanál el? (Csak célozz rá!)",
+      "impostorPrompt": "Mi az a titok, amit a szomszédaidról tudsz, de sosem mondanál el? (Csak célozz rá!)",
+      "category": "barátság",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-070",
+      "type": "TEXT",
+      "prompt": "Melyik állat lenne a tőled balra ülő, és miért?",
+      "impostorPrompt": "Melyik zöldség lenne a tőled balra ülő, és miért?",
+      "category": "roast",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-071",
+      "type": "TEXT",
+      "prompt": "Mi a legrosszabb dolog, amit egy buli után a telefonodban találhatsz?",
+      "impostorPrompt": "Mi a legrosszabb dolog, amit egy nyaralás után a bőröndödben találhatsz?",
+      "category": "buli",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-072",
+      "type": "TEXT",
+      "prompt": "Hogyan tüntetnél el egy holttestet egyetlen szóban?",
+      "impostorPrompt": "Hogyan takarítanál ki egy bulis lakást egyetlen szóban?",
+      "category": "bűnök",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-073",
+      "type": "TEXT",
+      "prompt": "Mi lenne a szexuális életed filmjének a címe?",
+      "impostorPrompt": "Mi lenne a munkahelyed filmjének a címe?",
+      "category": "szex",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-074",
+      "type": "TEXT",
+      "prompt": "Mi a legrosszabb dolog, ami a szüleid előtt kicsúszhat a szádon?",
+      "impostorPrompt": "Mi a legrosszabb dolog, ami a főnököd előtt kicsúszhat a szádon?",
+      "category": "kínos",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-075",
+      "type": "TEXT",
+      "prompt": "Mi lesz a tőled jobbra ülő legnagyobb bűne 10 év múlva?",
+      "impostorPrompt": "Mi lesz a tőled jobbra ülő legnagyobb sikere 10 év múlva?",
+      "category": "roast",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-076",
+      "type": "TEXT",
+      "prompt": "Mit csinálnál, ha 24 órára mindenki üzeneteit olvashatnád ebben a szobában?",
+      "impostorPrompt": "Mit csinálnál, ha 24 órára mindenki fizetését láthatnád ebben a szobában?",
+      "category": "barátság",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-077",
+      "type": "TEXT",
+      "prompt": "Mi lenne a tökéletes alibi egy rablás estéjére?",
+      "impostorPrompt": "Mi lenne a tökéletes kifogás egy kihagyott edzésre?",
+      "category": "bűnök",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-078",
+      "type": "TEXT",
+      "prompt": "Mi lenne a legrosszabb biztonsági szó?",
+      "impostorPrompt": "Mi lenne a legrosszabb WiFi-jelszó?",
+      "category": "szex",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-079",
+      "type": "TEXT",
+      "prompt": "Mit mondanál a rendőrnek, aki hajnali négykor csönget a buli miatt?",
+      "impostorPrompt": "Mit mondanál a postásnak, aki reggel hétkor csönget egy csomaggal?",
+      "category": "buli",
+      "difficulty": 2,
+      "level": "brutal",
+      "enabled": true
+    },
+    {
+      "id": "b-080",
+      "type": "TEXT",
+      "prompt": "Mi az a keresés, amit soha nem szeretnél, ha kiderülne rólad?",
+      "impostorPrompt": "Mi az a sorozat, amit soha nem szeretnél, ha kiderülne, hogy nézed?",
+      "category": "kínos",
+      "difficulty": 3,
+      "level": "brutal",
+      "enabled": true
+    }
+  ]
+}

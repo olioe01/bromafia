@@ -1,0 +1,808 @@
+{
+  "id": "spicy",
+  "name": "SPICY",
+  "level": "spicy",
+  "custom": false,
+  "questions": [
+    {
+      "id": "s-001",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha rákerestél az exed új párjára!",
+      "impostorPrompt": "Kézfeltartás – téma: exek. Figyeld a többieket, és olvadj be!",
+      "category": "exek",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-002",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha volt már olyan randin, amit az első tíz percben megbántál!",
+      "impostorPrompt": "Kézfeltartás – téma: randi. Figyeld a többieket, és olvadj be!",
+      "category": "randi",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-003",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha megbántál egy részegen elküldött üzenetet!",
+      "impostorPrompt": "Kézfeltartás – téma: üzenetek. Figyeld a többieket, és olvadj be!",
+      "category": "üzenetek",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-004",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha kitaláltál egy vészhelyzetet, hogy lelépj egy randiról!",
+      "impostorPrompt": "Kézfeltartás – téma: randi. Figyeld a többieket, és olvadj be!",
+      "category": "randi",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-005",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha visszamentél egy exedhez, pedig megfogadtad, hogy soha!",
+      "impostorPrompt": "Kézfeltartás – téma: exek. Figyeld a többieket, és olvadj be!",
+      "category": "exek",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-006",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha flörtöltél valakivel csak azért, hogy ingyen kapj valamit!",
+      "impostorPrompt": "Kézfeltartás – téma: flört. Figyeld a többieket, és olvadj be!",
+      "category": "flört",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-007",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha randiztál már egyszerre két emberrel úgy, hogy egyikük sem tudott a másikról!",
+      "impostorPrompt": "Kézfeltartás – téma: randi. Figyeld a többieket, és olvadj be!",
+      "category": "randi",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-008",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha rossz embernek küldtél el egy flörtölős üzenetet!",
+      "impostorPrompt": "Kézfeltartás – téma: üzenetek. Figyeld a többieket, és olvadj be!",
+      "category": "üzenetek",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-009",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha használtál randiappot ebben az évben!",
+      "impostorPrompt": "Kézfeltartás – téma: online. Figyeld a többieket, és olvadj be!",
+      "category": "online",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-010",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha összejöttél valakivel egy esküvőn!",
+      "impostorPrompt": "Kézfeltartás – téma: flört. Figyeld a többieket, és olvadj be!",
+      "category": "flört",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-011",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha még mindig megvan valami, amit az exedtől kaptál!",
+      "impostorPrompt": "Kézfeltartás – téma: exek. Figyeld a többieket, és olvadj be!",
+      "category": "exek",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-012",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha rossz nevet mondtál egy csók közben vagy utána!",
+      "impostorPrompt": "Kézfeltartás – téma: kínos. Figyeld a többieket, és olvadj be!",
+      "category": "kínos",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-013",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha beleszerettél egy barátod párjába!",
+      "impostorPrompt": "Kézfeltartás – téma: flört. Figyeld a többieket, és olvadj be!",
+      "category": "flört",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-014",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha szellemként eltűntél (ghostingoltál) valaki elől!",
+      "impostorPrompt": "Kézfeltartás – téma: kínos. Figyeld a többieket, és olvadj be!",
+      "category": "kínos",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-015",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha hazudtál a korodról vagy a magasságodról randin!",
+      "impostorPrompt": "Kézfeltartás – téma: randi. Figyeld a többieket, és olvadj be!",
+      "category": "randi",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-016",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha képernyőfotót küldtél valakinek egy flörtölős beszélgetésről!",
+      "impostorPrompt": "Kézfeltartás – téma: üzenetek. Figyeld a többieket, és olvadj be!",
+      "category": "üzenetek",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-017",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha lebuktál, hogy valakinek a régi képeit lájkolgattad!",
+      "impostorPrompt": "Kézfeltartás – téma: kínos. Figyeld a többieket, és olvadj be!",
+      "category": "kínos",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-018",
+      "type": "HAND_UP",
+      "prompt": "Emeld fel a kezed, ha valaha az exed barátjával vagy barátnőjével jöttél össze!",
+      "impostorPrompt": "Kézfeltartás – téma: exek. Figyeld a többieket, és olvadj be!",
+      "category": "exek",
+      "difficulty": 3,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-019",
+      "type": "POINT",
+      "prompt": "Ki házasodna meg először egy idegennel?",
+      "impostorPrompt": "Mutass rá valakire – téma: flört. Figyeld a többieket, és olvadj be!",
+      "category": "flört",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-020",
+      "type": "POINT",
+      "prompt": "Ki bukna le leghamarabb egy titkos kapcsolatban?",
+      "impostorPrompt": "Mutass rá valakire – téma: kapcsolatok. Figyeld a többieket, és olvadj be!",
+      "category": "kapcsolatok",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-021",
+      "type": "POINT",
+      "prompt": "Ki flörtölne először egy idegennel egy buliban?",
+      "impostorPrompt": "Mutass rá valakire – téma: flört. Figyeld a többieket, és olvadj be!",
+      "category": "flört",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-022",
+      "type": "POINT",
+      "prompt": "Ki az, akire a legkevésbé bíznál rá egy titkot?",
+      "impostorPrompt": "Mutass rá valakire – téma: kapcsolatok. Figyeld a többieket, és olvadj be!",
+      "category": "kapcsolatok",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-023",
+      "type": "POINT",
+      "prompt": "Ki írna leghamarabb az exének éjjel kettőkor?",
+      "impostorPrompt": "Mutass rá valakire – téma: exek. Figyeld a többieket, és olvadj be!",
+      "category": "exek",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-024",
+      "type": "POINT",
+      "prompt": "Kinek a randijai a legkínosabbak?",
+      "impostorPrompt": "Mutass rá valakire – téma: randi. Figyeld a többieket, és olvadj be!",
+      "category": "randi",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-025",
+      "type": "POINT",
+      "prompt": "Ki a társaság legnagyobb szívtiprója?",
+      "impostorPrompt": "Mutass rá valakire – téma: flört. Figyeld a többieket, és olvadj be!",
+      "category": "flört",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-026",
+      "type": "POINT",
+      "prompt": "Ki lenne a legféltékenyebb partner?",
+      "impostorPrompt": "Mutass rá valakire – téma: kapcsolatok. Figyeld a többieket, és olvadj be!",
+      "category": "kapcsolatok",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-027",
+      "type": "POINT",
+      "prompt": "Ki hozná el az anyukáját az első randira?",
+      "impostorPrompt": "Mutass rá valakire – téma: randi. Figyeld a többieket, és olvadj be!",
+      "category": "randi",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-028",
+      "type": "POINT",
+      "prompt": "Kinek van a legtöbb match a randiappban?",
+      "impostorPrompt": "Mutass rá valakire – téma: online. Figyeld a többieket, és olvadj be!",
+      "category": "online",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-029",
+      "type": "POINT",
+      "prompt": "Ki az, aki a legtöbbször kerül a friendzone-ba?",
+      "impostorPrompt": "Mutass rá valakire – téma: flört. Figyeld a többieket, és olvadj be!",
+      "category": "flört",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-030",
+      "type": "POINT",
+      "prompt": "Ki lenne képes szakítani SMS-ben?",
+      "impostorPrompt": "Mutass rá valakire – téma: kapcsolatok. Figyeld a többieket, és olvadj be!",
+      "category": "kapcsolatok",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-031",
+      "type": "POINT",
+      "prompt": "Kinek a legrosszabb az ízlése pasik/csajok terén?",
+      "impostorPrompt": "Mutass rá valakire – téma: randi. Figyeld a többieket, és olvadj be!",
+      "category": "randi",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-032",
+      "type": "POINT",
+      "prompt": "Ki csókolózna valakivel ebben a szobában a legszívesebben?",
+      "impostorPrompt": "Mutass rá valakire – téma: flört. Figyeld a többieket, és olvadj be!",
+      "category": "flört",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-033",
+      "type": "POINT",
+      "prompt": "Kinek van a legdrámaibb ex-sztorija?",
+      "impostorPrompt": "Mutass rá valakire – téma: exek. Figyeld a többieket, és olvadj be!",
+      "category": "exek",
+      "difficulty": 3,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-034",
+      "type": "POINT",
+      "prompt": "Ki menne bele leghamarabb egy nyitott kapcsolatba?",
+      "impostorPrompt": "Mutass rá valakire – téma: kapcsolatok. Figyeld a többieket, és olvadj be!",
+      "category": "kapcsolatok",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-035",
+      "type": "POINT",
+      "prompt": "Ki küldött már a legtöbb részeg üzenetet?",
+      "impostorPrompt": "Mutass rá valakire – téma: kínos. Figyeld a többieket, és olvadj be!",
+      "category": "kínos",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-036",
+      "type": "POINT",
+      "prompt": "Ki fizetne a legkevésbé szívesen egy első randin?",
+      "impostorPrompt": "Mutass rá valakire – téma: randi. Figyeld a többieket, és olvadj be!",
+      "category": "randi",
+      "difficulty": 3,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-037",
+      "type": "NUMBER",
+      "prompt": "Hányszor nézted meg az exed profilját az elmúlt hónapban?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: exek. Figyeld a többieket, és olvadj be!",
+      "category": "exek",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-038",
+      "type": "NUMBER",
+      "prompt": "Hány kínos randin voltál összesen?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: randi. Figyeld a többieket, és olvadj be!",
+      "category": "randi",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-039",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire vagy féltékeny?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: kapcsolatok. Figyeld a többieket, és olvadj be!",
+      "category": "kapcsolatok",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-040",
+      "type": "NUMBER",
+      "prompt": "Hány ember tudja a legkínosabb titkodat?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: kínos. Figyeld a többieket, és olvadj be!",
+      "category": "kínos",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-041",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire vagy jó a flörtölésben?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: flört. Figyeld a többieket, és olvadj be!",
+      "category": "flört",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-042",
+      "type": "NUMBER",
+      "prompt": "Hány randiappot töltöttél már le életedben?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: online. Figyeld a többieket, és olvadj be!",
+      "category": "online",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-043",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire vagy még oda az egyik exedért?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: exek. Figyeld a többieket, és olvadj be!",
+      "category": "exek",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-044",
+      "type": "NUMBER",
+      "prompt": "Hány hónap után mondanád ki először, hogy „szeretlek”?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: kapcsolatok. Figyeld a többieket, és olvadj be!",
+      "category": "kapcsolatok",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-045",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire lennél zavarban, ha az anyukád olvasná az üzeneteidet?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: flört. Figyeld a többieket, és olvadj be!",
+      "category": "flört",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-046",
+      "type": "NUMBER",
+      "prompt": "Hány randi után mutatnád be valakit a szüleidnek?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: randi. Figyeld a többieket, és olvadj be!",
+      "category": "randi",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-047",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire vagy jó a részeg üzenetek elkerülésében?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: kínos. Figyeld a többieket, és olvadj be!",
+      "category": "kínos",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-048",
+      "type": "NUMBER",
+      "prompt": "Hány komoly kapcsolatod volt eddig?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: kapcsolatok. Figyeld a többieket, és olvadj be!",
+      "category": "kapcsolatok",
+      "difficulty": 3,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-049",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire vonzódsz a rossz fiúkhoz/rossz lányokhoz?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: flört. Figyeld a többieket, és olvadj be!",
+      "category": "flört",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-050",
+      "type": "NUMBER",
+      "prompt": "Tízes skálán mennyire bánnád, ha a következő randidat a mama szervezné?",
+      "impostorPrompt": "Mutass egy számot (0–10) az ujjaiddal – téma: randi. Figyeld a többieket, és olvadj be!",
+      "category": "randi",
+      "difficulty": 3,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-051",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Meglátod az exedet egy új párjával.",
+      "impostorPrompt": "Arckifejezés – téma: exek. Figyeld a többieket, és olvadj be!",
+      "category": "exek",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-052",
+      "type": "FACE",
+      "prompt": "Arckifejezés: A haverod elárulja a legkínosabb titkodat.",
+      "impostorPrompt": "Arckifejezés – téma: kínos. Figyeld a többieket, és olvadj be!",
+      "category": "kínos",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-053",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Valaki három hónap után válaszol az üzenetedre.",
+      "impostorPrompt": "Arckifejezés – téma: üzenetek. Figyeld a többieket, és olvadj be!",
+      "category": "üzenetek",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-054",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Kiderül, hogy a randipartnered végig hazudott neked.",
+      "impostorPrompt": "Arckifejezés – téma: randi. Figyeld a többieket, és olvadj be!",
+      "category": "randi",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-055",
+      "type": "FACE",
+      "prompt": "Arckifejezés: A randipartnered megkérdezi, hogy feleződik-e a számla – egy kávénál.",
+      "impostorPrompt": "Arckifejezés – téma: randi. Figyeld a többieket, és olvadj be!",
+      "category": "randi",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-056",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Az anyukád hangosan felolvassa az üzenetedet a családi vacsorán.",
+      "impostorPrompt": "Arckifejezés – téma: kínos. Figyeld a többieket, és olvadj be!",
+      "category": "kínos",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-057",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Akibe szerelmes vagy, épp feléd sétál.",
+      "impostorPrompt": "Arckifejezés – téma: flört. Figyeld a többieket, és olvadj be!",
+      "category": "flört",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-058",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Az exed meghív az esküvőjére.",
+      "impostorPrompt": "Arckifejezés – téma: exek. Figyeld a többieket, és olvadj be!",
+      "category": "exek",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-059",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Az első randin a partnered a volt párjáról beszél egy órán át.",
+      "impostorPrompt": "Arckifejezés – téma: randi. Figyeld a többieket, és olvadj be!",
+      "category": "randi",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-060",
+      "type": "FACE",
+      "prompt": "Arckifejezés: Rájössz, hogy a flörtölős üzenetet a családi csoportba küldted.",
+      "impostorPrompt": "Arckifejezés – téma: üzenetek. Figyeld a többieket, és olvadj be!",
+      "category": "üzenetek",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-061",
+      "type": "FACE",
+      "prompt": "Arckifejezés: A tesód rajtakap, amint a tükör előtt csókolózást gyakorolsz.",
+      "impostorPrompt": "Arckifejezés – téma: kínos. Figyeld a többieket, és olvadj be!",
+      "category": "kínos",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-062",
+      "type": "FACE",
+      "prompt": "Arckifejezés: A legjobb barátod bevallja, hogy beléd szerelmes.",
+      "impostorPrompt": "Arckifejezés – téma: flört. Figyeld a többieket, és olvadj be!",
+      "category": "flört",
+      "difficulty": 3,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-063",
+      "type": "TEXT",
+      "prompt": "Mi a legrosszabb dolog, amit mondhatsz egy első randin?",
+      "impostorPrompt": "Mi a legrosszabb dolog, amit mondhatsz egy állásinterjún?",
+      "category": "randi",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-064",
+      "type": "TEXT",
+      "prompt": "Mi a legjobb csajozós/pasizós szöveg?",
+      "impostorPrompt": "Mi a legjobb szöveg, amivel lerázhatsz egy ügynököt?",
+      "category": "flört",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-065",
+      "type": "TEXT",
+      "prompt": "Mit írnál az exednek egyetlen szóban?",
+      "impostorPrompt": "Mit írnál a főnöködnek egyetlen szóban?",
+      "category": "exek",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-066",
+      "type": "TEXT",
+      "prompt": "Hol lenne a legrosszabb első randi helyszín?",
+      "impostorPrompt": "Hol lenne a legrosszabb hely egy családi ebédhez?",
+      "category": "randi",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-067",
+      "type": "TEXT",
+      "prompt": "Mi a legnagyobb red flag egy partnernél?",
+      "impostorPrompt": "Mi a legnagyobb red flag egy lakótársnál?",
+      "category": "kapcsolatok",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-068",
+      "type": "TEXT",
+      "prompt": "Mit írnál a randiappos profilod első mondatába?",
+      "impostorPrompt": "Mit írnál az önéletrajzod első mondatába?",
+      "category": "online",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-069",
+      "type": "TEXT",
+      "prompt": "Mi lenne a legkínosabb dolog, amit a szüleid megtalálhatnak a szobádban?",
+      "impostorPrompt": "Mi lenne a legkínosabb dolog, amit a főnököd megtalálhat az asztalodon?",
+      "category": "kínos",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-070",
+      "type": "TEXT",
+      "prompt": "Melyik hírességgel randiznál a legszívesebben?",
+      "impostorPrompt": "Melyik hírességgel mennél el a legszívesebben egy kirándulásra?",
+      "category": "flört",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-071",
+      "type": "TEXT",
+      "prompt": "Mit rendelnél az első randin, hogy lenyűgözd a másikat?",
+      "impostorPrompt": "Mit rendelnél egy üzleti vacsorán, hogy lenyűgözd a főnököt?",
+      "category": "randi",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-072",
+      "type": "TEXT",
+      "prompt": "Mi a legrosszabb módja egy szakításnak?",
+      "impostorPrompt": "Mi a legrosszabb módja egy felmondásnak?",
+      "category": "kapcsolatok",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-073",
+      "type": "TEXT",
+      "prompt": "Mi az a tulajdonság, amit az exedben a legjobban utáltál?",
+      "impostorPrompt": "Mi az a tulajdonság, amit egy tanárodban a legjobban utáltál?",
+      "category": "exek",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-074",
+      "type": "TEXT",
+      "prompt": "Mi a legkínosabb becenév, amit egy partner adhat?",
+      "impostorPrompt": "Mi a legkínosabb név egy kisállatnak?",
+      "category": "kínos",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-075",
+      "type": "TEXT",
+      "prompt": "Mit küldenél emojiban annak, aki tetszik?",
+      "impostorPrompt": "Mit küldenél emojiban a családi csoportba?",
+      "category": "flört",
+      "difficulty": 1,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-076",
+      "type": "TEXT",
+      "prompt": "Mi a legrosszabb ajándék Valentin-napra?",
+      "impostorPrompt": "Mi a legrosszabb ajándék anyák napjára?",
+      "category": "randi",
+      "difficulty": 3,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-077",
+      "type": "TEXT",
+      "prompt": "Mi az a dolog, amit soha nem bocsátanál meg egy partnernek?",
+      "impostorPrompt": "Mi az a dolog, amit soha nem bocsátanál meg egy szomszédnak?",
+      "category": "kapcsolatok",
+      "difficulty": 3,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-078",
+      "type": "TEXT",
+      "prompt": "Milyen képet tennél a randiprofilod első helyére?",
+      "impostorPrompt": "Milyen képet tennél a LinkedIn-profilodra?",
+      "category": "online",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-079",
+      "type": "TEXT",
+      "prompt": "Mi a legrosszabb hely egy első csókra?",
+      "impostorPrompt": "Mi a legrosszabb hely egy szunyókálásra?",
+      "category": "flört",
+      "difficulty": 2,
+      "level": "spicy",
+      "enabled": true
+    },
+    {
+      "id": "s-080",
+      "type": "TEXT",
+      "prompt": "Mit mondanál, ha az exed anyukája felhívna?",
+      "impostorPrompt": "Mit mondanál, ha a régi osztályfőnököd felhívna?",
+      "category": "kínos",
+      "difficulty": 3,
+      "level": "spicy",
+      "enabled": true
+    }
+  ]
+}
