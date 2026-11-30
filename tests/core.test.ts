@@ -115,6 +115,17 @@ describe('Hostváltás', () => {
     expect(room.players.hostId).toBe(host.id);
   });
 
+  it('a türelmi idő alatt más játékos csatlakozása nem veszi el a host jogát', () => {
+    const { room, host, players } = roomWithPlayers(3);
+    room.disconnect(host.id, 'sock-0');
+    room.disconnect(players[2]!.id, 'sock-2');
+    room.connect(players[2]!.id, 'sock-2b');
+    room.leave(players[1]!.id);
+    expect(room.players.hostId).toBe(host.id);
+    vi.advanceTimersByTime(10_001);
+    expect(room.players.hostId).toBe(players[2]!.id);
+  });
+
   it('kilépéskor azonnal átszáll', () => {
     const { room, host, players } = roomWithPlayers(3);
     room.leave(host.id);

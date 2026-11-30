@@ -16,6 +16,7 @@ export function RoomPage() {
   const room = useGameStore((s) => s.room);
   const match = useGameStore((s) => s.match);
   const game = useGameStore((s) => s.game);
+  const kicked = useGameStore((s) => s.kicked);
 
   useEffect(() => {
     // Képernyő ébren tartása játék közben, ahol támogatott.
@@ -25,6 +26,7 @@ export function RoomPage() {
     return () => void lock?.release();
   }, []);
 
+  if (kicked) return <Navigate to="/" replace />;
   if (!session || session.roomCode !== code.toUpperCase()) return <Navigate to={`/join/${code}`} replace />;
   if (!room || room.code !== session.roomCode) {
     return (

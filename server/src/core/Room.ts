@@ -70,6 +70,15 @@ export class Room {
     return this.players.connected().length > 0;
   }
 
+  /**
+   * Host biztosítása: ha nincs host, azonnal lesz. Ha a host csak lecsatlakozott, a türelmi idő
+   * alatt megtartja a jogát – csak utána száll át a következő aktív játékosra.
+   */
+  private refreshHost(): void {
+    if (this.timers.has('hostGrace')) this.players.ensureHost(false);
+    else this.players.ensureHost(true);
+  }
+
   private touch(): void {
     this.lastActivity = Date.now();
   }
@@ -117,7 +126,7 @@ export class Room {
     this.players.attach(playerId, socketId);
     this.timers.clear(`remove:${playerId}`);
     if (this.players.hostId === playerId) this.timers.clear('hostGrace');
-    this.players.ensureHost(true);
+    this.refreshHost();
     this.touch();
     this.syncNow();
   }
@@ -161,7 +170,7 @@ export class Room {
     this.timers.clear(`remove:${playerId}`);
     this.players.remove(playerId);
     this.match?.removePlayer(playerId);
-    this.players.ensureHost(true);
+    this.refreshHost();
     this.scheduleSync();
   }
 

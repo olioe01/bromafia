@@ -39,7 +39,7 @@ export function Lobby({ room, meId }: { room: RoomView; meId: string }) {
         </button>
         <div className="min-w-0">
           <p className="label">{t.lobby.code}</p>
-          <p className="font-display text-5xl leading-none tracking-[0.2em] text-gold-gradient">{room.code}</p>
+          <p className="font-display text-[clamp(2rem,10vw,3rem)] leading-none tracking-[0.18em] text-gold-gradient">{room.code}</p>
           <p className="mt-1 text-xs text-gold-200/50">{t.lobby.scanToJoin}</p>
         </div>
       </Card>
