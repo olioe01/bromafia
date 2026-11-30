@@ -1,0 +1,73 @@
+@import 'tailwindcss';
+@import '@fontsource/oswald/500.css';
+@import '@fontsource/oswald/700.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/800.css';
+
+@theme {
+  --font-display: 'Oswald', 'Arial Narrow', sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --color-noir-950: #070405;
+  --color-noir-900: #0e0809;
+  --color-noir-800: #170d0f;
+  --color-noir-700: #221416;
+  --color-noir-600: #301c1f;
+  --color-blood-400: #f0445e;
+  --color-blood-500: #dc1f3c;
+  --color-blood-600: #b3122e;
+  --color-blood-700: #8a0c22;
+  --color-bordeaux-800: #4a0a18;
+  --color-bordeaux-900: #2b0510;
+  --color-gold-200: #f6e7b0;
+  --color-gold-300: #ecd27a;
+  --color-gold-400: #d4af37;
+  --color-gold-500: #b8902a;
+  --color-gold-600: #8c6a1c;
+
+  --animate-shimmer: shimmer 3s linear infinite;
+  --animate-pulse-slow: pulse 2.4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes shimmer {
+  from { background-position: -200% 0; }
+  to { background-position: 200% 0; }
+}
+
+@layer base {
+  html, body, #root { height: 100%; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    @apply bg-noir-950 text-gold-200/90 font-sans antialiased;
+    background-image:
+      radial-gradient(1200px 600px at 50% -10%, rgb(138 12 34 / 0.35), transparent 60%),
+      radial-gradient(800px 500px at 100% 110%, rgb(212 175 55 / 0.08), transparent 60%);
+    background-attachment: fixed;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button { -webkit-user-select: none; user-select: none; touch-action: manipulation; }
+  input, textarea, select { font-size: 16px; } /* iOS ne zoomoljon */
+  :focus-visible { outline: 2px solid var(--color-gold-400); outline-offset: 2px; }
+}
+
+@layer components {
+  .text-gold-gradient {
+    background: linear-gradient(100deg, #8c6a1c 0%, #ecd27a 30%, #fff5d0 50%, #ecd27a 70%, #8c6a1c 100%);
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .glass {
+    @apply bg-noir-800/70 border border-gold-400/15 backdrop-blur-md shadow-[0_10px_40px_-10px_rgb(0_0_0/0.8)];
+  }
+  .felt {
+    background:
+      radial-gradient(circle at 50% 0%, rgb(220 31 60 / 0.25), transparent 70%),
+      linear-gradient(180deg, #2b0510, #170d0f);
+  }
+  .label { @apply font-display uppercase tracking-[0.2em] text-xs text-gold-400/70; }
+  .safe-bottom { padding-bottom: max(1rem, env(safe-area-inset-bottom)); }
+}

@@ -33,3 +33,4 @@ export const EMPTY_ROOM_TTL_MS = 30 * 60_000;
 /** Rajzvászon képaránya (szélesség / magasság). A koordináták 0..1 között normalizáltak. */
 export const CANVAS_ASPECT = 4 / 3;
 export const MAX_STROKE_POINTS = 1500;
+export type AvatarId = (typeof AVATARS)[number];
