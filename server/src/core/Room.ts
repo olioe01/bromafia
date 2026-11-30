@@ -243,7 +243,13 @@ export class Room {
       },
     });
     this.match = gm;
-    gm.start();
+    try {
+      gm.start();
+    } catch (err) {
+      gm.dispose();
+      this.match = null;
+      throw err;
+    }
     this.touch();
     this.scheduleSync();
   }

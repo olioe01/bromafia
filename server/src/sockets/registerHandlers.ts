@@ -55,9 +55,34 @@ type Handler<E extends ClientEventName> = (
   data: z.output<(typeof clientEventSchemas)[E]>,
 ) => ClientEventResults[E] | void;
 
+/** Kliens IP: a Cloudflare fejlécét csak helyi (tunnel) kapcsolatnál fogadjuk el. */
+function clientIp(socket: AppSocket): string {
+  const addr = socket.handshake.address;
+  const isLoopback = addr === '127.0.0.1' || addr === '::1' || addr === '::ffff:127.0.0.1';
+  const cf = socket.handshake.headers['cf-connecting-ip'];
+  return isLoopback && typeof cf === 'string' && cf ? cf : addr;
+}
+
+/** Csatlakozási próbálkozások (szobakód-találgatás) korlátozása IP-nként. */
+const JOIN_EVENTS = new Set<ClientEventName>(['room:join', 'room:resume', 'room:watch']);
+const JOIN_FAILURE_CODES = new Set(['ROOM_NOT_FOUND', 'INVALID_TOKEN']);
+
 export function registerSocketHandlers(io: AppServer, deps: HandlerDeps): void {
   const limits = deps.rateLimits ?? DEFAULT_RATE_LIMITS;
   const log = deps.log ?? ((msg, err) => console.error(`[socket] ${msg}`, err ?? ''));
+  const joinFailures = new Map<string, TokenBucket>();
+  const failureBucket = (ip: string) => {
+    let b = joinFailures.get(ip);
+    if (!b) {
+      // 15 hibás próbálkozás azonnal, utána percenként kb. 10.
+      b = new TokenBucket(limits.joinFailures?.capacity ?? 15, limits.joinFailures?.perSec ?? 10 / 60);
+      joinFailures.set(ip, b);
+    }
+    return b;
+  };
+  const cleanup = setInterval(() => joinFailures.clear(), 30 * 60_000);
+  cleanup.unref?.();
+  io.engine.on('close', () => clearInterval(cleanup));
 
   io.on('connection', (socket: AppSocket) => {
     const buckets = {
@@ -79,11 +104,17 @@ export function registerSocketHandlers(io: AppServer, deps: HandlerDeps): void {
         }
         const parsed = clientEventSchemas[event].safeParse(payload);
         if (!parsed.success) return reply({ ok: false, error: 'INVALID_PAYLOAD' });
+        const isJoin = JOIN_EVENTS.has(event);
+        const ip = isJoin ? clientIp(socket) : '';
+        if (isJoin && !failureBucket(ip).peek()) return reply({ ok: false, error: 'RATE_LIMITED' });
         try {
           const data = handler(parsed.data as never);
           reply({ ok: true, data: data ?? undefined });
         } catch (err) {
-          if (err instanceof GameError) return reply({ ok: false, error: err.code });
+          if (err instanceof GameError) {
+            if (isJoin && JOIN_FAILURE_CODES.has(err.code)) failureBucket(ip).take();
+            return reply({ ok: false, error: err.code });
+          }
           log(`Hiba a(z) ${event} eseményben`, err);
           reply({ ok: false, error: 'INTERNAL' });
         }

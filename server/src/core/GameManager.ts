@@ -77,6 +77,11 @@ export class GameManager {
 
   private buildPlan(): GameId[] {
     const s = this.deps.settings;
+    const selected = s.mode === 'quick' ? [s.quickGame] : s.championshipGames;
+    for (const id of this.eligibleGames(selected)) {
+      const err = this.deps.registry.get(id).validate?.(s, this.deps.content);
+      if (err) throw new GameError(err);
+    }
     if (s.mode === 'quick') {
       if (this.eligibleGames([s.quickGame]).length === 0) throw new GameError('GAME_DISABLED');
       return Array.from({ length: s.rounds }, () => s.quickGame);

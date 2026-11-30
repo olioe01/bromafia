@@ -173,3 +173,17 @@ describe('Socket.IO – titkos információk', () => {
     expect(third.ok).toBe(true);
   });
 });
+
+// Ennek kell utolsónak lennie: kimeríti a 127.0.0.1 csatlakozási keretét.
+describe('Socket.IO – szobakód-találgatás elleni védelem', () => {
+  it('IP-nként korlátozza a sikertelen csatlakozási kísérleteket, új socketről is', async () => {
+    const results: string[] = [];
+    for (let i = 0; i < 25; i++) {
+      const s = i % 5 === 0 ? await client() : sockets[sockets.length - 1]!;
+      const res = await send(s, 'room:join', { code: 'QQQQQ', name: `Tipp${i}`, avatar: '🎩' });
+      results.push(res.ok ? 'ok' : res.error);
+    }
+    expect(results.slice(0, 10).every((r) => r === 'ROOM_NOT_FOUND')).toBe(true);
+    expect(results.slice(-5).every((r) => r === 'RATE_LIMITED')).toBe(true);
+  });
+});

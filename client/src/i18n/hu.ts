@@ -302,7 +302,7 @@ export const hu = {
     INVALID_TARGET: 'Érvénytelen választás.',
     ALREADY_USED: 'Ezt már felhasználtad.',
     PLAYER_NOT_FOUND: 'Nincs ilyen játékos.',
-    CONTENT_INVALID: 'Hibás tartalom – ellenőrizd a mezőket (üres vagy duplikált elem?).',
+    CONTENT_INVALID: 'Nincs elég vagy hibás tartalom – ellenőrizd a csomagokat, a 18+ beállítást, illetve a szerkesztett mezőket.',
     INTERNAL: 'Szerverhiba történt.',
     disconnected: 'Megszakadt a kapcsolat…',
     kicked: 'A host kirúgott a szobából.',

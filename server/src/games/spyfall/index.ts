@@ -6,5 +6,6 @@ export const spyfallModule: GameModule = {
   minPlayers: 3,
   maxPlayers: 12,
   maxImpostors: (n) => (n >= 8 ? 2 : 1),
+  validate: (_s, content) => (content.spyfallLocations().length >= 2 ? null : 'CONTENT_INVALID'),
   createRound: (ctx) => new SpyfallRound(ctx),
 };

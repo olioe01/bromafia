@@ -87,3 +87,18 @@ describe('Meccs és bajnokság', () => {
     spy.mockRestore();
   });
 });
+
+describe('Indítás előtti tartalom-ellenőrzés', () => {
+  it('ha nincs használható kérdés, a meccs nem indul el és a szoba a lobbyban marad', () => {
+    const { room, host } = roomWithPlayers(4);
+    const base = testSettings();
+    room.updateSettings(
+      host.id,
+      // Csak 18+ csomag, de a 18+ tartalom ki van kapcsolva → üres kérdéskészlet.
+      { ...base, quickGame: 'fakin-it', adultContent: false, games: { ...base.games, 'fakin-it': { ...base.games['fakin-it'], packs: ['brutal'] } } },
+    );
+    expect(() => room.startMatch(host.id)).toThrow('CONTENT_INVALID');
+    expect(room.status).toBe('lobby');
+    expect(room.currentMatch).toBeNull();
+  });
+});

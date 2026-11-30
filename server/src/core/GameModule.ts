@@ -1,4 +1,5 @@
 import type { GameId } from '@shared/constants/index';
+import type { ErrorCode } from '@shared/events/index';
 import type { ActionResult, GameEvent, RoomSettings, Team } from '@shared/types/index';
 import type { ContentService } from '../services/ContentService';
 import type { Rng } from '../utils/random';
@@ -61,5 +62,7 @@ export interface GameModule {
   readonly minPlayers: number;
   readonly maxPlayers: number;
   maxImpostors(playerCount: number): number;
+  /** Indítás előtti ellenőrzés (pl. van-e elég engedélyezett tartalom). Hibakód vagy null. */
+  validate?(settings: RoomSettings, content: ContentService): ErrorCode | null;
   createRound(ctx: RoundContext): GameRound;
 }
