@@ -1,6 +1,10 @@
+import { existsSync } from 'node:fs';
 import { loadConfig } from './config/env';
 import { createBroMafiaServer } from './app';
 import { lanAddresses } from './services/network';
+
+// .env betöltése, ha van (Node beépített támogatással, külső csomag nélkül).
+if (existsSync('.env')) process.loadEnvFile('.env');
 
 const config = loadConfig();
 const server = createBroMafiaServer(config);

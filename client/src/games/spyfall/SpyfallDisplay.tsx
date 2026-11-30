@@ -15,7 +15,7 @@ export function SpyfallDisplay({ state, players }: GameDisplayProps<SpyfallPubli
     <div className="space-y-10 text-center">
       <PhaseTimer endsAt={state.phaseEndsAt} className="mx-auto max-w-3xl" />
       {state.phase === 'reveal' && (
-        <p className="font-display text-6xl uppercase text-gold-gradient">🕵️ {t.common.holdToReveal}</p>
+        <p className="font-display text-6xl uppercase text-gold-gradient">🕵️ {t.display.revealOnPhones}</p>
       )}
       {state.phase === 'questioning' && (
         <div className="flex items-center justify-center gap-12">

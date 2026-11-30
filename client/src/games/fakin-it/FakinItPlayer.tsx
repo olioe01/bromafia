@@ -22,9 +22,8 @@ function TaskCard({ priv }: { priv: FakinItPrivate }) {
   const t = useT();
   return (
     <>
-      <p className={priv.isImpostor ? 'font-display text-2xl uppercase text-blood-400' : 'label'}>
-        {priv.isImpostor ? `🎭 ${t.fakinIt.impostorTitle}` : t.fakinIt.crewTitle}
-      </p>
+      {/* Ugyanaz a stílus és méret mindkét szerepnél: messziről ne lehessen megkülönböztetni. */}
+      <p className="label">{priv.isImpostor ? t.fakinIt.impostorTitle : t.fakinIt.crewTitle}</p>
       <p className="font-display text-2xl leading-snug text-gold-100">{priv.cardText}</p>
     </>
   );

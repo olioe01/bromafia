@@ -177,7 +177,7 @@ export const hu = {
   fakinIt: {
     task: (i: number, n: number) => `${i}/${n}. feladat`,
     crewTitle: 'A feladatod',
-    impostorTitle: 'TE KAMUZOL!',
+    impostorTitle: 'Te kamuzol! Olvadj be:',
     skip: (n: number) => `Kellemetlen? Átugrás (${n})`,
     readyForAction: 'Megértettem',
     getReady: 'Készülj…',
@@ -238,6 +238,7 @@ export const hu = {
     joinAt: 'Csatlakozz:',
     waiting: 'Várakozás a játékosokra…',
     connectTitle: 'TV mód',
+    revealOnPhones: 'Nézzétek meg titokban a szerepeteket a telefonotokon!',
   },
   admin: {
     title: 'Tartalomszerkesztő',
